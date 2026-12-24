@@ -1,0 +1,13 @@
+.env
+.venv/
+.pgdata/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+~$*
+
+# Tableau autosave files
+*.twbr
+~*

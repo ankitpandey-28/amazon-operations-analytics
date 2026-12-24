@@ -1,0 +1,22 @@
+category,revenue_rank,product_name,revenue
+Beauty,1,Skincare item 0341,153349
+Beauty,2,Makeup item 0243,134300
+Beauty,3,Fragrance item 0194,132512
+Books,1,Children item 0160,81179
+Books,2,Academic item 0265,75348
+Books,3,Academic item 0013,75132
+Electronics,1,Wearables item 0043,1603459
+Electronics,2,Wearables item 0015,1564934
+Electronics,3,Accessories item 0050,1564827
+Fashion,1,Menswear item 0198,635572
+Fashion,2,Womenswear item 0261,577434
+Fashion,3,Menswear item 0226,555645
+Grocery,1,Snacks item 0179,144545
+Grocery,2,Snacks item 0123,132435
+Grocery,3,Snacks item 0235,121779
+Home & Kitchen,1,Appliances item 0185,724808
+Home & Kitchen,2,Storage item 0024,644026
+Home & Kitchen,3,Appliances item 0437,571388
+Sports & Toys,1,Toys item 0245,190940
+Sports & Toys,2,Outdoor item 0462,177648
+Sports & Toys,3,Fitness item 0315,172149

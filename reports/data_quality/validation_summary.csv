@@ -1,0 +1,39 @@
+check,category,table,severity,records_checked,records_failed,status
+Duplicate customer_id,Uniqueness,customers,Error,15000,0,PASS
+Duplicate product_id,Uniqueness,products,Error,480,0,PASS
+Duplicate warehouse_id,Uniqueness,warehouses,Error,8,0,PASS
+Duplicate partner_id,Uniqueness,delivery_partners,Error,6,0,PASS
+Duplicate order_id,Uniqueness,orders,Error,60042,150,FAIL
+Duplicate shipment_id,Uniqueness,shipments,Error,57902,0,PASS
+Missing customer_id,Completeness,orders,Error,60042,60,FAIL
+Missing product_id,Completeness,orders,Error,60042,0,PASS
+Missing warehouse_id,Completeness,orders,Error,60042,0,PASS
+Missing region,Completeness,orders,Error,60042,85,FAIL
+Missing order_date,Completeness,orders,Error,60042,0,PASS
+Missing net_amount,Completeness,orders,Error,60042,0,PASS
+Missing order_id,Completeness,shipments,Error,57902,0,PASS
+Missing warehouse_id,Completeness,shipments,Error,57902,0,PASS
+Missing partner_id,Completeness,shipments,Error,57902,0,PASS
+Missing promised_date,Completeness,shipments,Error,57902,0,PASS
+Invalid order_date,Validity,orders,Error,60042,40,FAIL
+Invalid cancel_date,Validity,orders,Error,60042,0,PASS
+Invalid return_date,Validity,orders,Error,60042,0,PASS
+Invalid promised_date,Validity,shipments,Error,57902,0,PASS
+Invalid ship_date,Validity,shipments,Error,57902,0,PASS
+Invalid delivery_date,Validity,shipments,Error,57902,0,PASS
+Negative revenue,Validity,orders,Error,60042,45,FAIL
+Revenue does not match price x qty,Accuracy,orders,Error,60042,20,FAIL
+Extreme order value,Accuracy,orders,Warning,60042,0,PASS
+Non-standard region text,Validity,orders,Error,60042,120,FAIL
+Invalid shipment status,Validity,shipments,Error,57902,50,FAIL
+customer_id not in customers,Integrity,orders,Error,60042,0,PASS
+product_id not in products,Integrity,orders,Error,60042,35,FAIL
+warehouse_id not in warehouses,Integrity,orders,Error,60042,0,PASS
+order_id not in orders,Integrity,shipments,Error,57902,0,PASS
+warehouse_id not in warehouses,Integrity,shipments,Error,57902,0,PASS
+partner_id not in delivery_partners,Integrity,shipments,Error,57902,0,PASS
+Delivered before shipped,Consistency,shipments,Error,57902,55,FAIL
+Shipped before ordered,Consistency,shipments,Error,57902,0,PASS
+Delivered status without delivery date,Consistency,shipments,Error,57902,0,PASS
+Cancelled flag without cancel date,Consistency,orders,Error,60042,0,PASS
+Cancelled order has a shipment,Consistency,orders,Error,60042,0,PASS

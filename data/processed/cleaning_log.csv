@@ -1,0 +1,12 @@
+problem,action,rows,reasoning
+Exact duplicate order rows,Quarantined extra copies,150,"Every column matches, so the first copy holds all the information."
+"Same order_id, different content",Quarantined all copies,0,There is no basis for choosing which version is right.
+Invalid order_date,Quarantined,40,"The order cannot be placed in a reporting week, and guessing would distort trends."
+product_id not in product master,Quarantined,35,Breaks the foreign key and cannot be assigned to a category.
+Region with odd case or spaces,Standardised text,120,Formatting only; the meaning is clear.
+Missing region,Filled from customer master,85,Orders ship to the customer's registered region in this data model.
+Negative or mismatched net_amount,Recalculated,65,"net = quantity x unit_price x (1 - discount), and all inputs are present."
+Missing customer_id,"Kept, left blank",60,The order and revenue are real. Only customer-level analysis excludes it.
+Delivery date before ship date,Quarantined shipment and its order,55,The true date is unknown. Keeping only the order would create a false backlog item.
+Shipment of a quarantined order,Quarantined,72,Keeps both tables consistent with each other.
+Invalid shipment status,Derived from dates,50,Ship and delivery dates determine the status completely.

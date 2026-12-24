@@ -1,0 +1,11 @@
+region,partner_name,focus_due,base_pct,focus_pct,extra_misses
+West,SwiftLine Logistics,341,95.8,34.9,208
+North,BlueRoute Express,181,98.4,93.4,9
+South,Meridian Couriers,134,97.4,91.0,8
+North,UrbanHop Last-Mile,145,95.4,90.3,7
+North,Cargonaut Freight,52,94.1,86.5,4
+South,UrbanHop Last-Mile,100,95.8,92.0,4
+South,BlueRoute Express,187,97.5,96.3,2
+South,Cargonaut Freight,42,93.5,88.1,2
+East,Cargonaut Freight,85,89.4,87.1,2
+West,TrailFast Delivery,66,94.8,92.4,2

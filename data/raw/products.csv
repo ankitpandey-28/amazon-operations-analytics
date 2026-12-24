@@ -1,0 +1,481 @@
+product_id,product_name,category,subcategory,list_price,unit_cost
+P0001,Smartphones item 0001,Electronics,Smartphones,5123.0,3708.0
+P0002,Menswear item 0002,Fashion,Menswear,1308.0,768.0
+P0003,Cookware item 0003,Home & Kitchen,Cookware,1997.0,1279.0
+P0004,Staples item 0004,Grocery,Staples,460.0,273.0
+P0005,Skincare item 0005,Beauty,Skincare,546.0,332.0
+P0006,Fiction item 0006,Books,Fiction,493.0,376.0
+P0007,Fitness item 0007,Sports & Toys,Fitness,765.0,582.0
+P0008,Audio item 0008,Electronics,Audio,11671.0,8801.0
+P0009,Womenswear item 0009,Fashion,Womenswear,809.0,606.0
+P0010,Furnishing item 0010,Home & Kitchen,Furnishing,654.0,388.0
+P0011,Snacks item 0011,Grocery,Snacks,261.0,176.0
+P0012,Haircare item 0012,Beauty,Haircare,501.0,324.0
+P0013,Academic item 0013,Books,Academic,839.0,599.0
+P0014,Outdoor item 0014,Sports & Toys,Outdoor,615.0,428.0
+P0015,Wearables item 0015,Electronics,Wearables,11605.0,8421.0
+P0016,Footwear item 0016,Fashion,Footwear,1119.0,781.0
+P0017,Appliances item 0017,Home & Kitchen,Appliances,956.0,694.0
+P0018,Beverages item 0018,Grocery,Beverages,388.0,289.0
+P0019,Makeup item 0019,Beauty,Makeup,813.0,460.0
+P0020,Children item 0020,Books,Children,341.0,202.0
+P0021,Toys item 0021,Sports & Toys,Toys,620.0,475.0
+P0022,Accessories item 0022,Electronics,Accessories,5453.0,3978.0
+P0023,Kidswear item 0023,Fashion,Kidswear,1631.0,1049.0
+P0024,Storage item 0024,Home & Kitchen,Storage,3569.0,2300.0
+P0025,Household item 0025,Grocery,Household,596.0,439.0
+P0026,Fragrance item 0026,Beauty,Fragrance,1107.0,786.0
+P0027,Business item 0027,Books,Business,498.0,360.0
+P0028,Games item 0028,Sports & Toys,Games,1175.0,737.0
+P0029,Smartphones item 0029,Electronics,Smartphones,7723.0,5308.0
+P0030,Menswear item 0030,Fashion,Menswear,1219.0,820.0
+P0031,Cookware item 0031,Home & Kitchen,Cookware,1042.0,584.0
+P0032,Staples item 0032,Grocery,Staples,441.0,257.0
+P0033,Skincare item 0033,Beauty,Skincare,794.0,481.0
+P0034,Fiction item 0034,Books,Fiction,422.0,263.0
+P0035,Fitness item 0035,Sports & Toys,Fitness,498.0,274.0
+P0036,Audio item 0036,Electronics,Audio,9601.0,5858.0
+P0037,Womenswear item 0037,Fashion,Womenswear,1336.0,1006.0
+P0038,Furnishing item 0038,Home & Kitchen,Furnishing,2018.0,1381.0
+P0039,Snacks item 0039,Grocery,Snacks,305.0,197.0
+P0040,Haircare item 0040,Beauty,Haircare,334.0,255.0
+P0041,Academic item 0041,Books,Academic,341.0,258.0
+P0042,Outdoor item 0042,Sports & Toys,Outdoor,1018.0,741.0
+P0043,Wearables item 0043,Electronics,Wearables,11139.0,6142.0
+P0044,Footwear item 0044,Fashion,Footwear,1182.0,876.0
+P0045,Appliances item 0045,Home & Kitchen,Appliances,2878.0,2164.0
+P0046,Beverages item 0046,Grocery,Beverages,370.0,227.0
+P0047,Makeup item 0047,Beauty,Makeup,712.0,497.0
+P0048,Children item 0048,Books,Children,195.0,112.0
+P0049,Toys item 0049,Sports & Toys,Toys,1227.0,771.0
+P0050,Accessories item 0050,Electronics,Accessories,10833.0,6609.0
+P0051,Kidswear item 0051,Fashion,Kidswear,1214.0,794.0
+P0052,Storage item 0052,Home & Kitchen,Storage,882.0,567.0
+P0053,Household item 0053,Grocery,Household,440.0,337.0
+P0054,Fragrance item 0054,Beauty,Fragrance,489.0,301.0
+P0055,Business item 0055,Books,Business,323.0,200.0
+P0056,Games item 0056,Sports & Toys,Games,877.0,675.0
+P0057,Smartphones item 0057,Electronics,Smartphones,4037.0,2926.0
+P0058,Menswear item 0058,Fashion,Menswear,1173.0,882.0
+P0059,Cookware item 0059,Home & Kitchen,Cookware,1171.0,794.0
+P0060,Staples item 0060,Grocery,Staples,518.0,348.0
+P0061,Skincare item 0061,Beauty,Skincare,691.0,436.0
+P0062,Fiction item 0062,Books,Fiction,257.0,177.0
+P0063,Fitness item 0063,Sports & Toys,Fitness,792.0,546.0
+P0064,Audio item 0064,Electronics,Audio,5639.0,3908.0
+P0065,Womenswear item 0065,Fashion,Womenswear,1057.0,770.0
+P0066,Furnishing item 0066,Home & Kitchen,Furnishing,2206.0,1541.0
+P0067,Snacks item 0067,Grocery,Snacks,347.0,225.0
+P0068,Haircare item 0068,Beauty,Haircare,526.0,392.0
+P0069,Academic item 0069,Books,Academic,439.0,309.0
+P0070,Outdoor item 0070,Sports & Toys,Outdoor,900.0,630.0
+P0071,Wearables item 0071,Electronics,Wearables,8764.0,5659.0
+P0072,Footwear item 0072,Fashion,Footwear,1256.0,727.0
+P0073,Appliances item 0073,Home & Kitchen,Appliances,1225.0,875.0
+P0074,Beverages item 0074,Grocery,Beverages,465.0,269.0
+P0075,Makeup item 0075,Beauty,Makeup,894.0,567.0
+P0076,Children item 0076,Books,Children,244.0,164.0
+P0077,Toys item 0077,Sports & Toys,Toys,596.0,390.0
+P0078,Accessories item 0078,Electronics,Accessories,4497.0,2634.0
+P0079,Kidswear item 0079,Fashion,Kidswear,976.0,597.0
+P0080,Storage item 0080,Home & Kitchen,Storage,1294.0,813.0
+P0081,Household item 0081,Grocery,Household,714.0,479.0
+P0082,Fragrance item 0082,Beauty,Fragrance,488.0,322.0
+P0083,Business item 0083,Books,Business,218.0,126.0
+P0084,Games item 0084,Sports & Toys,Games,1340.0,988.0
+P0085,Smartphones item 0085,Electronics,Smartphones,5206.0,3143.0
+P0086,Menswear item 0086,Fashion,Menswear,1391.0,942.0
+P0087,Cookware item 0087,Home & Kitchen,Cookware,1943.0,1156.0
+P0088,Staples item 0088,Grocery,Staples,477.0,365.0
+P0089,Skincare item 0089,Beauty,Skincare,576.0,448.0
+P0090,Fiction item 0090,Books,Fiction,280.0,186.0
+P0091,Fitness item 0091,Sports & Toys,Fitness,657.0,491.0
+P0092,Audio item 0092,Electronics,Audio,9164.0,5886.0
+P0093,Womenswear item 0093,Fashion,Womenswear,1235.0,686.0
+P0094,Furnishing item 0094,Home & Kitchen,Furnishing,1979.0,1183.0
+P0095,Snacks item 0095,Grocery,Snacks,369.0,264.0
+P0096,Haircare item 0096,Beauty,Haircare,918.0,643.0
+P0097,Academic item 0097,Books,Academic,674.0,497.0
+P0098,Outdoor item 0098,Sports & Toys,Outdoor,561.0,385.0
+P0099,Wearables item 0099,Electronics,Wearables,4136.0,3029.0
+P0100,Footwear item 0100,Fashion,Footwear,1426.0,905.0
+P0101,Appliances item 0101,Home & Kitchen,Appliances,1453.0,835.0
+P0102,Beverages item 0102,Grocery,Beverages,408.0,315.0
+P0103,Makeup item 0103,Beauty,Makeup,826.0,607.0
+P0104,Children item 0104,Books,Children,297.0,214.0
+P0105,Toys item 0105,Sports & Toys,Toys,718.0,397.0
+P0106,Accessories item 0106,Electronics,Accessories,4230.0,3173.0
+P0107,Kidswear item 0107,Fashion,Kidswear,1596.0,1102.0
+P0108,Storage item 0108,Home & Kitchen,Storage,851.0,536.0
+P0109,Household item 0109,Grocery,Household,621.0,357.0
+P0110,Fragrance item 0110,Beauty,Fragrance,727.0,480.0
+P0111,Business item 0111,Books,Business,532.0,379.0
+P0112,Games item 0112,Sports & Toys,Games,600.0,462.0
+P0113,Smartphones item 0113,Electronics,Smartphones,6164.0,4435.0
+P0114,Menswear item 0114,Fashion,Menswear,812.0,520.0
+P0115,Cookware item 0115,Home & Kitchen,Cookware,2381.0,1649.0
+P0116,Staples item 0116,Grocery,Staples,455.0,312.0
+P0117,Skincare item 0117,Beauty,Skincare,486.0,334.0
+P0118,Fiction item 0118,Books,Fiction,275.0,177.0
+P0119,Fitness item 0119,Sports & Toys,Fitness,950.0,536.0
+P0120,Audio item 0120,Electronics,Audio,5278.0,3001.0
+P0121,Womenswear item 0121,Fashion,Womenswear,929.0,602.0
+P0122,Furnishing item 0122,Home & Kitchen,Furnishing,1303.0,997.0
+P0123,Snacks item 0123,Grocery,Snacks,972.0,568.0
+P0124,Haircare item 0124,Beauty,Haircare,596.0,331.0
+P0125,Academic item 0125,Books,Academic,304.0,219.0
+P0126,Outdoor item 0126,Sports & Toys,Outdoor,894.0,551.0
+P0127,Wearables item 0127,Electronics,Wearables,4894.0,3811.0
+P0128,Footwear item 0128,Fashion,Footwear,1862.0,1337.0
+P0129,Appliances item 0129,Home & Kitchen,Appliances,1791.0,1163.0
+P0130,Beverages item 0130,Grocery,Beverages,278.0,159.0
+P0131,Makeup item 0131,Beauty,Makeup,765.0,589.0
+P0132,Children item 0132,Books,Children,405.0,241.0
+P0133,Toys item 0133,Sports & Toys,Toys,1066.0,697.0
+P0134,Accessories item 0134,Electronics,Accessories,9539.0,6756.0
+P0135,Kidswear item 0135,Fashion,Kidswear,755.0,447.0
+P0136,Storage item 0136,Home & Kitchen,Storage,1324.0,853.0
+P0137,Household item 0137,Grocery,Household,522.0,398.0
+P0138,Fragrance item 0138,Beauty,Fragrance,841.0,618.0
+P0139,Business item 0139,Books,Business,471.0,338.0
+P0140,Games item 0140,Sports & Toys,Games,841.0,537.0
+P0141,Smartphones item 0141,Electronics,Smartphones,9397.0,6791.0
+P0142,Menswear item 0142,Fashion,Menswear,996.0,627.0
+P0143,Cookware item 0143,Home & Kitchen,Cookware,1189.0,834.0
+P0144,Staples item 0144,Grocery,Staples,221.0,126.0
+P0145,Skincare item 0145,Beauty,Skincare,389.0,247.0
+P0146,Fiction item 0146,Books,Fiction,345.0,211.0
+P0147,Fitness item 0147,Sports & Toys,Fitness,596.0,458.0
+P0148,Audio item 0148,Electronics,Audio,3540.0,2596.0
+P0149,Womenswear item 0149,Fashion,Womenswear,768.0,488.0
+P0150,Furnishing item 0150,Home & Kitchen,Furnishing,2479.0,1410.0
+P0151,Snacks item 0151,Grocery,Snacks,275.0,168.0
+P0152,Haircare item 0152,Beauty,Haircare,380.0,295.0
+P0153,Academic item 0153,Books,Academic,521.0,388.0
+P0154,Outdoor item 0154,Sports & Toys,Outdoor,1036.0,678.0
+P0155,Wearables item 0155,Electronics,Wearables,6171.0,4130.0
+P0156,Footwear item 0156,Fashion,Footwear,1457.0,962.0
+P0157,Appliances item 0157,Home & Kitchen,Appliances,1411.0,1066.0
+P0158,Beverages item 0158,Grocery,Beverages,158.0,89.0
+P0159,Makeup item 0159,Beauty,Makeup,467.0,338.0
+P0160,Children item 0160,Books,Children,897.0,561.0
+P0161,Toys item 0161,Sports & Toys,Toys,907.0,556.0
+P0162,Accessories item 0162,Electronics,Accessories,9845.0,7396.0
+P0163,Kidswear item 0163,Fashion,Kidswear,1719.0,1058.0
+P0164,Storage item 0164,Home & Kitchen,Storage,1721.0,1104.0
+P0165,Household item 0165,Grocery,Household,435.0,318.0
+P0166,Fragrance item 0166,Beauty,Fragrance,430.0,289.0
+P0167,Business item 0167,Books,Business,233.0,166.0
+P0168,Games item 0168,Sports & Toys,Games,1387.0,1013.0
+P0169,Smartphones item 0169,Electronics,Smartphones,7307.0,4386.0
+P0170,Menswear item 0170,Fashion,Menswear,1242.0,899.0
+P0171,Cookware item 0171,Home & Kitchen,Cookware,1717.0,989.0
+P0172,Staples item 0172,Grocery,Staples,385.0,293.0
+P0173,Skincare item 0173,Beauty,Skincare,850.0,624.0
+P0174,Fiction item 0174,Books,Fiction,393.0,292.0
+P0175,Fitness item 0175,Sports & Toys,Fitness,801.0,621.0
+P0176,Audio item 0176,Electronics,Audio,7384.0,5091.0
+P0177,Womenswear item 0177,Fashion,Womenswear,1582.0,1215.0
+P0178,Furnishing item 0178,Home & Kitchen,Furnishing,1227.0,740.0
+P0179,Snacks item 0179,Grocery,Snacks,1057.0,582.0
+P0180,Haircare item 0180,Beauty,Haircare,363.0,216.0
+P0181,Academic item 0181,Books,Academic,454.0,312.0
+P0182,Outdoor item 0182,Sports & Toys,Outdoor,674.0,454.0
+P0183,Wearables item 0183,Electronics,Wearables,6777.0,5272.0
+P0184,Footwear item 0184,Fashion,Footwear,1429.0,1062.0
+P0185,Appliances item 0185,Home & Kitchen,Appliances,3920.0,2271.0
+P0186,Beverages item 0186,Grocery,Beverages,238.0,141.0
+P0187,Makeup item 0187,Beauty,Makeup,405.0,311.0
+P0188,Children item 0188,Books,Children,462.0,307.0
+P0189,Toys item 0189,Sports & Toys,Toys,1307.0,848.0
+P0190,Accessories item 0190,Electronics,Accessories,5465.0,3575.0
+P0191,Kidswear item 0191,Fashion,Kidswear,726.0,411.0
+P0192,Storage item 0192,Home & Kitchen,Storage,1725.0,1152.0
+P0193,Household item 0193,Grocery,Household,355.0,239.0
+P0194,Fragrance item 0194,Beauty,Fragrance,990.0,680.0
+P0195,Business item 0195,Books,Business,447.0,287.0
+P0196,Games item 0196,Sports & Toys,Games,1097.0,694.0
+P0197,Smartphones item 0197,Electronics,Smartphones,10135.0,6568.0
+P0198,Menswear item 0198,Fashion,Menswear,2292.0,1682.0
+P0199,Cookware item 0199,Home & Kitchen,Cookware,985.0,551.0
+P0200,Staples item 0200,Grocery,Staples,406.0,291.0
+P0201,Skincare item 0201,Beauty,Skincare,990.0,685.0
+P0202,Fiction item 0202,Books,Fiction,389.0,220.0
+P0203,Fitness item 0203,Sports & Toys,Fitness,739.0,496.0
+P0204,Audio item 0204,Electronics,Audio,6369.0,4254.0
+P0205,Womenswear item 0205,Fashion,Womenswear,2200.0,1397.0
+P0206,Furnishing item 0206,Home & Kitchen,Furnishing,1397.0,970.0
+P0207,Snacks item 0207,Grocery,Snacks,575.0,348.0
+P0208,Haircare item 0208,Beauty,Haircare,536.0,360.0
+P0209,Academic item 0209,Books,Academic,161.0,125.0
+P0210,Outdoor item 0210,Sports & Toys,Outdoor,515.0,369.0
+P0211,Wearables item 0211,Electronics,Wearables,9318.0,5278.0
+P0212,Footwear item 0212,Fashion,Footwear,981.0,545.0
+P0213,Appliances item 0213,Home & Kitchen,Appliances,2106.0,1184.0
+P0214,Beverages item 0214,Grocery,Beverages,564.0,383.0
+P0215,Makeup item 0215,Beauty,Makeup,680.0,486.0
+P0216,Children item 0216,Books,Children,648.0,392.0
+P0217,Toys item 0217,Sports & Toys,Toys,804.0,572.0
+P0218,Accessories item 0218,Electronics,Accessories,9227.0,6955.0
+P0219,Kidswear item 0219,Fashion,Kidswear,1102.0,758.0
+P0220,Storage item 0220,Home & Kitchen,Storage,1215.0,782.0
+P0221,Household item 0221,Grocery,Household,542.0,356.0
+P0222,Fragrance item 0222,Beauty,Fragrance,498.0,293.0
+P0223,Business item 0223,Books,Business,345.0,251.0
+P0224,Games item 0224,Sports & Toys,Games,964.0,610.0
+P0225,Smartphones item 0225,Electronics,Smartphones,10817.0,6263.0
+P0226,Menswear item 0226,Fashion,Menswear,1918.0,1487.0
+P0227,Cookware item 0227,Home & Kitchen,Cookware,936.0,528.0
+P0228,Staples item 0228,Grocery,Staples,384.0,250.0
+P0229,Skincare item 0229,Beauty,Skincare,791.0,597.0
+P0230,Fiction item 0230,Books,Fiction,308.0,205.0
+P0231,Fitness item 0231,Sports & Toys,Fitness,762.0,578.0
+P0232,Audio item 0232,Electronics,Audio,6409.0,4834.0
+P0233,Womenswear item 0233,Fashion,Womenswear,1421.0,983.0
+P0234,Furnishing item 0234,Home & Kitchen,Furnishing,1572.0,982.0
+P0235,Snacks item 0235,Grocery,Snacks,790.0,447.0
+P0236,Haircare item 0236,Beauty,Haircare,640.0,452.0
+P0237,Academic item 0237,Books,Academic,429.0,308.0
+P0238,Outdoor item 0238,Sports & Toys,Outdoor,901.0,639.0
+P0239,Wearables item 0239,Electronics,Wearables,7689.0,5243.0
+P0240,Footwear item 0240,Fashion,Footwear,959.0,696.0
+P0241,Appliances item 0241,Home & Kitchen,Appliances,1691.0,1211.0
+P0242,Beverages item 0242,Grocery,Beverages,362.0,262.0
+P0243,Makeup item 0243,Beauty,Makeup,961.0,641.0
+P0244,Children item 0244,Books,Children,389.0,301.0
+P0245,Toys item 0245,Sports & Toys,Toys,1714.0,1135.0
+P0246,Accessories item 0246,Electronics,Accessories,10332.0,7389.0
+P0247,Kidswear item 0247,Fashion,Kidswear,1257.0,967.0
+P0248,Storage item 0248,Home & Kitchen,Storage,1877.0,1149.0
+P0249,Household item 0249,Grocery,Household,548.0,372.0
+P0250,Fragrance item 0250,Beauty,Fragrance,404.0,287.0
+P0251,Business item 0251,Books,Business,427.0,285.0
+P0252,Games item 0252,Sports & Toys,Games,991.0,589.0
+P0253,Smartphones item 0253,Electronics,Smartphones,6484.0,4125.0
+P0254,Menswear item 0254,Fashion,Menswear,1383.0,798.0
+P0255,Cookware item 0255,Home & Kitchen,Cookware,1588.0,887.0
+P0256,Staples item 0256,Grocery,Staples,524.0,321.0
+P0257,Skincare item 0257,Beauty,Skincare,1115.0,662.0
+P0258,Fiction item 0258,Books,Fiction,406.0,252.0
+P0259,Fitness item 0259,Sports & Toys,Fitness,1287.0,1002.0
+P0260,Audio item 0260,Electronics,Audio,6641.0,4598.0
+P0261,Womenswear item 0261,Fashion,Womenswear,2063.0,1263.0
+P0262,Furnishing item 0262,Home & Kitchen,Furnishing,1846.0,1351.0
+P0263,Snacks item 0263,Grocery,Snacks,515.0,321.0
+P0264,Haircare item 0264,Beauty,Haircare,501.0,280.0
+P0265,Academic item 0265,Books,Academic,720.0,539.0
+P0266,Outdoor item 0266,Sports & Toys,Outdoor,1389.0,822.0
+P0267,Wearables item 0267,Electronics,Wearables,5282.0,3709.0
+P0268,Footwear item 0268,Fashion,Footwear,672.0,481.0
+P0269,Appliances item 0269,Home & Kitchen,Appliances,1329.0,858.0
+P0270,Beverages item 0270,Grocery,Beverages,336.0,230.0
+P0271,Makeup item 0271,Beauty,Makeup,592.0,327.0
+P0272,Children item 0272,Books,Children,529.0,359.0
+P0273,Toys item 0273,Sports & Toys,Toys,1385.0,1002.0
+P0274,Accessories item 0274,Electronics,Accessories,3842.0,2364.0
+P0275,Kidswear item 0275,Fashion,Kidswear,726.0,443.0
+P0276,Storage item 0276,Home & Kitchen,Storage,1036.0,671.0
+P0277,Household item 0277,Grocery,Household,503.0,291.0
+P0278,Fragrance item 0278,Beauty,Fragrance,950.0,616.0
+P0279,Business item 0279,Books,Business,389.0,264.0
+P0280,Games item 0280,Sports & Toys,Games,527.0,325.0
+P0281,Smartphones item 0281,Electronics,Smartphones,7598.0,4816.0
+P0282,Menswear item 0282,Fashion,Menswear,979.0,628.0
+P0283,Cookware item 0283,Home & Kitchen,Cookware,1253.0,795.0
+P0284,Staples item 0284,Grocery,Staples,501.0,344.0
+P0285,Skincare item 0285,Beauty,Skincare,766.0,452.0
+P0286,Fiction item 0286,Books,Fiction,574.0,320.0
+P0287,Fitness item 0287,Sports & Toys,Fitness,1442.0,999.0
+P0288,Audio item 0288,Electronics,Audio,9281.0,5829.0
+P0289,Womenswear item 0289,Fashion,Womenswear,1499.0,966.0
+P0290,Furnishing item 0290,Home & Kitchen,Furnishing,907.0,653.0
+P0291,Snacks item 0291,Grocery,Snacks,594.0,429.0
+P0292,Haircare item 0292,Beauty,Haircare,596.0,453.0
+P0293,Academic item 0293,Books,Academic,605.0,456.0
+P0294,Outdoor item 0294,Sports & Toys,Outdoor,782.0,491.0
+P0295,Wearables item 0295,Electronics,Wearables,6277.0,3884.0
+P0296,Footwear item 0296,Fashion,Footwear,913.0,538.0
+P0297,Appliances item 0297,Home & Kitchen,Appliances,1234.0,843.0
+P0298,Beverages item 0298,Grocery,Beverages,781.0,523.0
+P0299,Makeup item 0299,Beauty,Makeup,506.0,347.0
+P0300,Children item 0300,Books,Children,410.0,230.0
+P0301,Toys item 0301,Sports & Toys,Toys,782.0,534.0
+P0302,Accessories item 0302,Electronics,Accessories,7005.0,4771.0
+P0303,Kidswear item 0303,Fashion,Kidswear,1286.0,902.0
+P0304,Storage item 0304,Home & Kitchen,Storage,1838.0,1079.0
+P0305,Household item 0305,Grocery,Household,468.0,281.0
+P0306,Fragrance item 0306,Beauty,Fragrance,1084.0,685.0
+P0307,Business item 0307,Books,Business,231.0,139.0
+P0308,Games item 0308,Sports & Toys,Games,749.0,568.0
+P0309,Smartphones item 0309,Electronics,Smartphones,5330.0,3162.0
+P0310,Menswear item 0310,Fashion,Menswear,832.0,639.0
+P0311,Cookware item 0311,Home & Kitchen,Cookware,1782.0,1223.0
+P0312,Staples item 0312,Grocery,Staples,370.0,266.0
+P0313,Skincare item 0313,Beauty,Skincare,242.0,170.0
+P0314,Fiction item 0314,Books,Fiction,428.0,253.0
+P0315,Fitness item 0315,Sports & Toys,Fitness,1645.0,937.0
+P0316,Audio item 0316,Electronics,Audio,2949.0,2295.0
+P0317,Womenswear item 0317,Fashion,Womenswear,492.0,320.0
+P0318,Furnishing item 0318,Home & Kitchen,Furnishing,1747.0,973.0
+P0319,Snacks item 0319,Grocery,Snacks,665.0,487.0
+P0320,Haircare item 0320,Beauty,Haircare,515.0,361.0
+P0321,Academic item 0321,Books,Academic,449.0,319.0
+P0322,Outdoor item 0322,Sports & Toys,Outdoor,315.0,185.0
+P0323,Wearables item 0323,Electronics,Wearables,7105.0,4693.0
+P0324,Footwear item 0324,Fashion,Footwear,1433.0,1003.0
+P0325,Appliances item 0325,Home & Kitchen,Appliances,1243.0,922.0
+P0326,Beverages item 0326,Grocery,Beverages,405.0,256.0
+P0327,Makeup item 0327,Beauty,Makeup,716.0,407.0
+P0328,Children item 0328,Books,Children,396.0,263.0
+P0329,Toys item 0329,Sports & Toys,Toys,1399.0,996.0
+P0330,Accessories item 0330,Electronics,Accessories,6975.0,4603.0
+P0331,Kidswear item 0331,Fashion,Kidswear,1331.0,815.0
+P0332,Storage item 0332,Home & Kitchen,Storage,1268.0,904.0
+P0333,Household item 0333,Grocery,Household,407.0,289.0
+P0334,Fragrance item 0334,Beauty,Fragrance,826.0,536.0
+P0335,Business item 0335,Books,Business,547.0,350.0
+P0336,Games item 0336,Sports & Toys,Games,576.0,386.0
+P0337,Smartphones item 0337,Electronics,Smartphones,6311.0,4074.0
+P0338,Menswear item 0338,Fashion,Menswear,1336.0,755.0
+P0339,Cookware item 0339,Home & Kitchen,Cookware,651.0,367.0
+P0340,Staples item 0340,Grocery,Staples,435.0,320.0
+P0341,Skincare item 0341,Beauty,Skincare,1330.0,846.0
+P0342,Fiction item 0342,Books,Fiction,290.0,200.0
+P0343,Fitness item 0343,Sports & Toys,Fitness,678.0,403.0
+P0344,Audio item 0344,Electronics,Audio,6614.0,3790.0
+P0345,Womenswear item 0345,Fashion,Womenswear,1151.0,819.0
+P0346,Furnishing item 0346,Home & Kitchen,Furnishing,1299.0,957.0
+P0347,Snacks item 0347,Grocery,Snacks,654.0,504.0
+P0348,Haircare item 0348,Beauty,Haircare,327.0,240.0
+P0349,Academic item 0349,Books,Academic,283.0,205.0
+P0350,Outdoor item 0350,Sports & Toys,Outdoor,871.0,672.0
+P0351,Wearables item 0351,Electronics,Wearables,10290.0,6274.0
+P0352,Footwear item 0352,Fashion,Footwear,920.0,566.0
+P0353,Appliances item 0353,Home & Kitchen,Appliances,1006.0,704.0
+P0354,Beverages item 0354,Grocery,Beverages,224.0,135.0
+P0355,Makeup item 0355,Beauty,Makeup,415.0,305.0
+P0356,Children item 0356,Books,Children,195.0,111.0
+P0357,Toys item 0357,Sports & Toys,Toys,735.0,405.0
+P0358,Accessories item 0358,Electronics,Accessories,8209.0,6105.0
+P0359,Kidswear item 0359,Fashion,Kidswear,1294.0,963.0
+P0360,Storage item 0360,Home & Kitchen,Storage,1804.0,1033.0
+P0361,Household item 0361,Grocery,Household,294.0,177.0
+P0362,Fragrance item 0362,Beauty,Fragrance,350.0,219.0
+P0363,Business item 0363,Books,Business,438.0,263.0
+P0364,Games item 0364,Sports & Toys,Games,1263.0,854.0
+P0365,Smartphones item 0365,Electronics,Smartphones,6614.0,4663.0
+P0366,Menswear item 0366,Fashion,Menswear,1305.0,1005.0
+P0367,Cookware item 0367,Home & Kitchen,Cookware,1389.0,891.0
+P0368,Staples item 0368,Grocery,Staples,385.0,225.0
+P0369,Skincare item 0369,Beauty,Skincare,544.0,388.0
+P0370,Fiction item 0370,Books,Fiction,530.0,393.0
+P0371,Fitness item 0371,Sports & Toys,Fitness,887.0,571.0
+P0372,Audio item 0372,Electronics,Audio,9018.0,6367.0
+P0373,Womenswear item 0373,Fashion,Womenswear,1182.0,755.0
+P0374,Furnishing item 0374,Home & Kitchen,Furnishing,1136.0,672.0
+P0375,Snacks item 0375,Grocery,Snacks,547.0,332.0
+P0376,Haircare item 0376,Beauty,Haircare,599.0,428.0
+P0377,Academic item 0377,Books,Academic,579.0,362.0
+P0378,Outdoor item 0378,Sports & Toys,Outdoor,676.0,376.0
+P0379,Wearables item 0379,Electronics,Wearables,3351.0,2168.0
+P0380,Footwear item 0380,Fashion,Footwear,1392.0,792.0
+P0381,Appliances item 0381,Home & Kitchen,Appliances,2328.0,1394.0
+P0382,Beverages item 0382,Grocery,Beverages,631.0,472.0
+P0383,Makeup item 0383,Beauty,Makeup,1035.0,692.0
+P0384,Children item 0384,Books,Children,719.0,493.0
+P0385,Toys item 0385,Sports & Toys,Toys,853.0,521.0
+P0386,Accessories item 0386,Electronics,Accessories,4561.0,3030.0
+P0387,Kidswear item 0387,Fashion,Kidswear,442.0,267.0
+P0388,Storage item 0388,Home & Kitchen,Storage,743.0,558.0
+P0389,Household item 0389,Grocery,Household,559.0,317.0
+P0390,Fragrance item 0390,Beauty,Fragrance,325.0,225.0
+P0391,Business item 0391,Books,Business,425.0,280.0
+P0392,Games item 0392,Sports & Toys,Games,1149.0,866.0
+P0393,Smartphones item 0393,Electronics,Smartphones,6715.0,5108.0
+P0394,Menswear item 0394,Fashion,Menswear,991.0,685.0
+P0395,Cookware item 0395,Home & Kitchen,Cookware,1033.0,739.0
+P0396,Staples item 0396,Grocery,Staples,800.0,536.0
+P0397,Skincare item 0397,Beauty,Skincare,254.0,185.0
+P0398,Fiction item 0398,Books,Fiction,280.0,179.0
+P0399,Fitness item 0399,Sports & Toys,Fitness,812.0,559.0
+P0400,Audio item 0400,Electronics,Audio,5618.0,4331.0
+P0401,Womenswear item 0401,Fashion,Womenswear,1441.0,1110.0
+P0402,Furnishing item 0402,Home & Kitchen,Furnishing,1504.0,932.0
+P0403,Snacks item 0403,Grocery,Snacks,284.0,162.0
+P0404,Haircare item 0404,Beauty,Haircare,820.0,469.0
+P0405,Academic item 0405,Books,Academic,280.0,204.0
+P0406,Outdoor item 0406,Sports & Toys,Outdoor,1013.0,739.0
+P0407,Wearables item 0407,Electronics,Wearables,11097.0,7057.0
+P0408,Footwear item 0408,Fashion,Footwear,877.0,680.0
+P0409,Appliances item 0409,Home & Kitchen,Appliances,1137.0,638.0
+P0410,Beverages item 0410,Grocery,Beverages,427.0,318.0
+P0411,Makeup item 0411,Beauty,Makeup,577.0,440.0
+P0412,Children item 0412,Books,Children,414.0,293.0
+P0413,Toys item 0413,Sports & Toys,Toys,1101.0,792.0
+P0414,Accessories item 0414,Electronics,Accessories,4692.0,2863.0
+P0415,Kidswear item 0415,Fashion,Kidswear,1099.0,687.0
+P0416,Storage item 0416,Home & Kitchen,Storage,955.0,589.0
+P0417,Household item 0417,Grocery,Household,579.0,355.0
+P0418,Fragrance item 0418,Beauty,Fragrance,897.0,613.0
+P0419,Business item 0419,Books,Business,328.0,250.0
+P0420,Games item 0420,Sports & Toys,Games,949.0,665.0
+P0421,Smartphones item 0421,Electronics,Smartphones,10823.0,7114.0
+P0422,Menswear item 0422,Fashion,Menswear,1267.0,979.0
+P0423,Cookware item 0423,Home & Kitchen,Cookware,957.0,544.0
+P0424,Staples item 0424,Grocery,Staples,257.0,159.0
+P0425,Skincare item 0425,Beauty,Skincare,455.0,321.0
+P0426,Fiction item 0426,Books,Fiction,350.0,229.0
+P0427,Fitness item 0427,Sports & Toys,Fitness,1214.0,860.0
+P0428,Audio item 0428,Electronics,Audio,5795.0,3504.0
+P0429,Womenswear item 0429,Fashion,Womenswear,733.0,417.0
+P0430,Furnishing item 0430,Home & Kitchen,Furnishing,1273.0,829.0
+P0431,Snacks item 0431,Grocery,Snacks,418.0,307.0
+P0432,Haircare item 0432,Beauty,Haircare,462.0,276.0
+P0433,Academic item 0433,Books,Academic,340.0,245.0
+P0434,Outdoor item 0434,Sports & Toys,Outdoor,953.0,682.0
+P0435,Wearables item 0435,Electronics,Wearables,3559.0,2463.0
+P0436,Footwear item 0436,Fashion,Footwear,1022.0,573.0
+P0437,Appliances item 0437,Home & Kitchen,Appliances,3384.0,2125.0
+P0438,Beverages item 0438,Grocery,Beverages,512.0,324.0
+P0439,Makeup item 0439,Beauty,Makeup,814.0,559.0
+P0440,Children item 0440,Books,Children,631.0,384.0
+P0441,Toys item 0441,Sports & Toys,Toys,1617.0,1182.0
+P0442,Accessories item 0442,Electronics,Accessories,10223.0,7974.0
+P0443,Kidswear item 0443,Fashion,Kidswear,900.0,681.0
+P0444,Storage item 0444,Home & Kitchen,Storage,787.0,508.0
+P0445,Household item 0445,Grocery,Household,652.0,504.0
+P0446,Fragrance item 0446,Beauty,Fragrance,555.0,401.0
+P0447,Business item 0447,Books,Business,358.0,267.0
+P0448,Games item 0448,Sports & Toys,Games,1095.0,805.0
+P0449,Smartphones item 0449,Electronics,Smartphones,6538.0,4850.0
+P0450,Menswear item 0450,Fashion,Menswear,1205.0,844.0
+P0451,Cookware item 0451,Home & Kitchen,Cookware,1582.0,1167.0
+P0452,Staples item 0452,Grocery,Staples,656.0,483.0
+P0453,Skincare item 0453,Beauty,Skincare,705.0,488.0
+P0454,Fiction item 0454,Books,Fiction,257.0,147.0
+P0455,Fitness item 0455,Sports & Toys,Fitness,605.0,434.0
+P0456,Audio item 0456,Electronics,Audio,5157.0,3545.0
+P0457,Womenswear item 0457,Fashion,Womenswear,1264.0,869.0
+P0458,Furnishing item 0458,Home & Kitchen,Furnishing,974.0,723.0
+P0459,Snacks item 0459,Grocery,Snacks,313.0,218.0
+P0460,Haircare item 0460,Beauty,Haircare,671.0,469.0
+P0461,Academic item 0461,Books,Academic,310.0,182.0
+P0462,Outdoor item 0462,Sports & Toys,Outdoor,1559.0,1167.0
+P0463,Wearables item 0463,Electronics,Wearables,5407.0,3930.0
+P0464,Footwear item 0464,Fashion,Footwear,1435.0,996.0
+P0465,Appliances item 0465,Home & Kitchen,Appliances,1334.0,836.0
+P0466,Beverages item 0466,Grocery,Beverages,293.0,171.0
+P0467,Makeup item 0467,Beauty,Makeup,494.0,377.0
+P0468,Children item 0468,Books,Children,371.0,213.0
+P0469,Toys item 0469,Sports & Toys,Toys,745.0,538.0
+P0470,Accessories item 0470,Electronics,Accessories,10709.0,7523.0
+P0471,Kidswear item 0471,Fashion,Kidswear,797.0,577.0
+P0472,Storage item 0472,Home & Kitchen,Storage,1207.0,726.0
+P0473,Household item 0473,Grocery,Household,526.0,353.0
+P0474,Fragrance item 0474,Beauty,Fragrance,1182.0,804.0
+P0475,Business item 0475,Books,Business,469.0,357.0
+P0476,Games item 0476,Sports & Toys,Games,1027.0,774.0
+P0477,Smartphones item 0477,Electronics,Smartphones,8936.0,6312.0
+P0478,Menswear item 0478,Fashion,Menswear,1680.0,957.0
+P0479,Cookware item 0479,Home & Kitchen,Cookware,2328.0,1586.0
+P0480,Staples item 0480,Grocery,Staples,554.0,370.0

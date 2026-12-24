@@ -1,0 +1,6 @@
+order_status,orders,pct_of_orders
+Delivered,53744,89.93
+Returned,3595,6.02
+Cancelled,1987,3.32
+Shipped,340,0.57
+Processing,96,0.16

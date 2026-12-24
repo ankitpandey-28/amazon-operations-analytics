@@ -1,0 +1,17 @@
+# HIDDEN GROUND TRUTH used ONLY by the data generator (and by tests, to check that
+# the root cause engine finds what was planted). Analytics code must never read it.
+demand:
+  - {name: "Republic Day sale", start: "2026-01-19", end: "2026-01-25", multiplier: 1.45}
+  - {name: "Summer sale",       start: "2026-05-04", end: "2026-05-10", multiplier: 1.40}
+  - {name: "Mid-year sale",     start: "2026-07-20", end: "2026-07-26", multiplier: 1.55}
+  - {name: "Festive ramp",      start: "2026-09-28", end: "2026-10-18", multiplier: 1.45}
+  - {name: "Festive peak",      start: "2026-10-19", end: "2026-11-08", multiplier: 1.75}
+
+incidents:
+  carrier_breakdown:      {start: "2026-03-02", end: "2026-03-22", partner_id: "DP01", region: "West",  late_prob: 0.80}
+  stockout:               {start: "2026-06-08", end: "2026-06-28", warehouse_id: "WH05", categories: ["Electronics", "Home & Kitchen"], cancel_prob: 0.55}
+  sizing_defect:          {start: "2026-04-13", end: "2026-05-03", category: "Fashion", return_prob: 0.38}
+  demand_drop:            {start: "2026-08-24", end: "2026-09-13", region: "North", category: "Electronics", keep_share: 0.25}
+  labour_shortage:        {start: "2026-10-19", end: "2026-11-01", warehouse_id: "WH07", capacity_factor: 0.48}
+  recent_carrier_slip:    {start: "2026-11-16", end: "2026-12-02", partner_id: "DP04", region: "South", late_prob: 0.40}
+monsoon: {start: "2026-07-01", end: "2026-08-31", regions: ["East", "West"], extra_late_prob: 0.025}

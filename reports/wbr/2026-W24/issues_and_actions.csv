@@ -1,0 +1,4 @@
+severity,kpi,issue,action,owner,due
+High,Order Cancellation Rate,"Order Cancellation Rate is 7.6% against a target of 4.0% (last week 3.1%). Largest contributor: Bengaluru FC / Home & Kitchen at 58.1%, against 4.2% over the previous 8 weeks (a clear change from recent weeks).","Check stock and cancellation reasons for Bengaluru FC / Home & Kitchen, and re-route orders if stock is short.",Inventory manager,22 Jun 2026
+Medium,Late Dispatch Rate,"Late Dispatch Rate is 5.3% against a target of 5.0% (last week 5.7%). Largest contributor: Ahmedabad FC at 10.0%, against 9.2% over the previous 8 weeks (in line with recent weeks).",Review pick and pack staffing at Ahmedabad FC and add a shift until late dispatch is back under target.,Warehouse operations manager,22 Jun 2026
+Medium,Total Revenue,Revenue fell -17.6% against last week. No sale event explains it.,Split the fall by region and category to find the source.,Business analyst,22 Jun 2026

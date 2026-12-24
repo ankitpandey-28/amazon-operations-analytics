@@ -1,0 +1,16 @@
+order_id,order_date,region,net_amount,payment_method,order_status
+O0059843,2026-12-02,South,11671.00,Cash on Delivery,Processing
+O0059852,2026-12-02,North,10290.00,UPI,Shipped
+O0059747,2026-12-02,North,10025.10,UPI,Processing
+O0059806,2026-12-02,West,9397.00,Cash on Delivery,Processing
+O0059814,2026-12-02,West,8764.00,Card,Processing
+O0059782,2026-12-02,South,8640.90,Cash on Delivery,Processing
+O0059862,2026-12-02,South,8489.20,Card,Processing
+O0059841,2026-12-02,West,8457.30,Card,Processing
+O0059752,2026-12-02,South,8160.85,Cash on Delivery,Processing
+O0059876,2026-12-02,South,7384.00,Cash on Delivery,Processing
+O0059795,2026-12-02,North,6626.25,Cash on Delivery,Processing
+O0059860,2026-12-02,East,6576.30,Card,Shipped
+O0059809,2026-12-02,Central,6438.15,Cash on Delivery,Processing
+O0059825,2026-12-02,East,6409.00,Card,Shipped
+O0059859,2026-12-02,South,6379.25,Card,Processing

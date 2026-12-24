@@ -1,0 +1,5 @@
+delivery_bucket,deliveries,pct_of_deliveries,late_pct
+1. 0-2 days,22348,39.0,0.0
+2. 3 days,20300,35.4,0.0
+3. 4-5 days,11491,20.0,7.6
+4. 6+ days,3200,5.6,83.2

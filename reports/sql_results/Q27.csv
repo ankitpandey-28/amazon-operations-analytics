@@ -1,0 +1,11 @@
+warehouse_name,category,focus_orders,base_pct,focus_pct,cancelled,out_of_stock
+Bengaluru FC,Electronics,61,2.9,60.7,37,35
+Bengaluru FC,Home & Kitchen,78,2.3,46.2,36,31
+Mumbai FC,Fashion,91,2.8,9.9,9,0
+Hyderabad FC,Home & Kitchen,56,1.1,10.7,6,0
+Mumbai FC,Home & Kitchen,72,4.3,8.3,6,1
+Delhi NCR FC,Fashion,136,1.9,3.7,5,1
+Kolkata FC,Home & Kitchen,62,0.0,3.2,2,0
+Ahmedabad FC,Grocery,58,4.0,6.9,4,0
+Hyderabad FC,Fashion,84,1.9,3.6,3,0
+Nagpur FC,Home & Kitchen,45,1.7,4.4,2,0

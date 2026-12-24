@@ -1,0 +1,661 @@
+table,row_number,record_id,check,category,severity,value
+orders,5549,O0057978,Duplicate order_id,Uniqueness,Error,
+orders,7242,O0018505,Duplicate order_id,Uniqueness,Error,
+orders,8901,O0016694,Duplicate order_id,Uniqueness,Error,
+orders,10055,O0000935,Duplicate order_id,Uniqueness,Error,
+orders,10230,O0010500,Duplicate order_id,Uniqueness,Error,
+orders,12967,O0006742,Duplicate order_id,Uniqueness,Error,
+orders,14940,O0017025,Duplicate order_id,Uniqueness,Error,
+orders,16138,O0058837,Duplicate order_id,Uniqueness,Error,
+orders,16252,O0032524,Duplicate order_id,Uniqueness,Error,
+orders,16929,O0008580,Duplicate order_id,Uniqueness,Error,
+orders,17482,O0013196,Duplicate order_id,Uniqueness,Error,
+orders,17724,O0042042,Duplicate order_id,Uniqueness,Error,
+orders,18281,O0051988,Duplicate order_id,Uniqueness,Error,
+orders,18285,O0058667,Duplicate order_id,Uniqueness,Error,
+orders,18365,O0030760,Duplicate order_id,Uniqueness,Error,
+orders,18846,O0011927,Duplicate order_id,Uniqueness,Error,
+orders,19477,O0003232,Duplicate order_id,Uniqueness,Error,
+orders,19531,O0012820,Duplicate order_id,Uniqueness,Error,
+orders,19595,O0003889,Duplicate order_id,Uniqueness,Error,
+orders,20529,O0021794,Duplicate order_id,Uniqueness,Error,
+orders,21318,O0035210,Duplicate order_id,Uniqueness,Error,
+orders,21686,O0003283,Duplicate order_id,Uniqueness,Error,
+orders,21692,O0017935,Duplicate order_id,Uniqueness,Error,
+orders,22050,O0007689,Duplicate order_id,Uniqueness,Error,
+orders,22079,O0054684,Duplicate order_id,Uniqueness,Error,
+orders,22342,O0007403,Duplicate order_id,Uniqueness,Error,
+orders,23112,O0059677,Duplicate order_id,Uniqueness,Error,
+orders,23509,O0042777,Duplicate order_id,Uniqueness,Error,
+orders,23817,O0030634,Duplicate order_id,Uniqueness,Error,
+orders,24997,O0045041,Duplicate order_id,Uniqueness,Error,
+orders,25626,O0007790,Duplicate order_id,Uniqueness,Error,
+orders,26547,O0055115,Duplicate order_id,Uniqueness,Error,
+orders,26572,O0026122,Duplicate order_id,Uniqueness,Error,
+orders,26581,O0002370,Duplicate order_id,Uniqueness,Error,
+orders,26622,O0008971,Duplicate order_id,Uniqueness,Error,
+orders,27785,O0005750,Duplicate order_id,Uniqueness,Error,
+orders,27852,O0059606,Duplicate order_id,Uniqueness,Error,
+orders,28013,O0054297,Duplicate order_id,Uniqueness,Error,
+orders,28379,O0001934,Duplicate order_id,Uniqueness,Error,
+orders,28640,O0020472,Duplicate order_id,Uniqueness,Error,
+orders,28866,O0058995,Duplicate order_id,Uniqueness,Error,
+orders,29439,O0055318,Duplicate order_id,Uniqueness,Error,
+orders,29571,O0044821,Duplicate order_id,Uniqueness,Error,
+orders,29582,O0048454,Duplicate order_id,Uniqueness,Error,
+orders,29721,O0013841,Duplicate order_id,Uniqueness,Error,
+orders,30181,O0028462,Duplicate order_id,Uniqueness,Error,
+orders,30544,O0039724,Duplicate order_id,Uniqueness,Error,
+orders,30671,O0041322,Duplicate order_id,Uniqueness,Error,
+orders,30974,O0044195,Duplicate order_id,Uniqueness,Error,
+orders,31255,O0041980,Duplicate order_id,Uniqueness,Error,
+orders,32074,O0045506,Duplicate order_id,Uniqueness,Error,
+orders,33233,O0040354,Duplicate order_id,Uniqueness,Error,
+orders,33973,O0032296,Duplicate order_id,Uniqueness,Error,
+orders,34260,O0018801,Duplicate order_id,Uniqueness,Error,
+orders,34305,O0019663,Duplicate order_id,Uniqueness,Error,
+orders,34866,O0013727,Duplicate order_id,Uniqueness,Error,
+orders,34943,O0008273,Duplicate order_id,Uniqueness,Error,
+orders,34976,O0019817,Duplicate order_id,Uniqueness,Error,
+orders,35606,O0041034,Duplicate order_id,Uniqueness,Error,
+orders,36387,O0050987,Duplicate order_id,Uniqueness,Error,
+orders,36397,O0020207,Duplicate order_id,Uniqueness,Error,
+orders,36428,O0043427,Duplicate order_id,Uniqueness,Error,
+orders,36505,O0045949,Duplicate order_id,Uniqueness,Error,
+orders,37126,O0049192,Duplicate order_id,Uniqueness,Error,
+orders,37584,O0004093,Duplicate order_id,Uniqueness,Error,
+orders,37991,O0000579,Duplicate order_id,Uniqueness,Error,
+orders,38198,O0023819,Duplicate order_id,Uniqueness,Error,
+orders,39210,O0005418,Duplicate order_id,Uniqueness,Error,
+orders,39238,O0057295,Duplicate order_id,Uniqueness,Error,
+orders,40475,O0033509,Duplicate order_id,Uniqueness,Error,
+orders,40580,O0041483,Duplicate order_id,Uniqueness,Error,
+orders,40710,O0016572,Duplicate order_id,Uniqueness,Error,
+orders,40789,O0050964,Duplicate order_id,Uniqueness,Error,
+orders,41032,O0005765,Duplicate order_id,Uniqueness,Error,
+orders,41092,O0039006,Duplicate order_id,Uniqueness,Error,
+orders,42009,O0046898,Duplicate order_id,Uniqueness,Error,
+orders,42186,O0015468,Duplicate order_id,Uniqueness,Error,
+orders,42286,O0055011,Duplicate order_id,Uniqueness,Error,
+orders,42417,O0018893,Duplicate order_id,Uniqueness,Error,
+orders,42776,O0023505,Duplicate order_id,Uniqueness,Error,
+orders,42817,O0035795,Duplicate order_id,Uniqueness,Error,
+orders,42978,O0057034,Duplicate order_id,Uniqueness,Error,
+orders,43156,O0010540,Duplicate order_id,Uniqueness,Error,
+orders,43498,O0021726,Duplicate order_id,Uniqueness,Error,
+orders,43684,O0018239,Duplicate order_id,Uniqueness,Error,
+orders,44486,O0022103,Duplicate order_id,Uniqueness,Error,
+orders,44514,O0051035,Duplicate order_id,Uniqueness,Error,
+orders,44834,O0027351,Duplicate order_id,Uniqueness,Error,
+orders,45063,O0037304,Duplicate order_id,Uniqueness,Error,
+orders,45169,O0032060,Duplicate order_id,Uniqueness,Error,
+orders,46179,O0043920,Duplicate order_id,Uniqueness,Error,
+orders,46880,O0030165,Duplicate order_id,Uniqueness,Error,
+orders,46956,O0018615,Duplicate order_id,Uniqueness,Error,
+orders,47477,O0031781,Duplicate order_id,Uniqueness,Error,
+orders,48050,O0056345,Duplicate order_id,Uniqueness,Error,
+orders,48837,O0025941,Duplicate order_id,Uniqueness,Error,
+orders,49437,O0041162,Duplicate order_id,Uniqueness,Error,
+orders,49446,O0053302,Duplicate order_id,Uniqueness,Error,
+orders,49465,O0049848,Duplicate order_id,Uniqueness,Error,
+orders,49837,O0050871,Duplicate order_id,Uniqueness,Error,
+orders,50157,O0049050,Duplicate order_id,Uniqueness,Error,
+orders,50162,O0001818,Duplicate order_id,Uniqueness,Error,
+orders,50178,O0043120,Duplicate order_id,Uniqueness,Error,
+orders,50277,O0036919,Duplicate order_id,Uniqueness,Error,
+orders,50504,O0041346,Duplicate order_id,Uniqueness,Error,
+orders,50576,O0051874,Duplicate order_id,Uniqueness,Error,
+orders,50591,O0030727,Duplicate order_id,Uniqueness,Error,
+orders,51138,O0041386,Duplicate order_id,Uniqueness,Error,
+orders,51326,O0024321,Duplicate order_id,Uniqueness,Error,
+orders,51511,O0031347,Duplicate order_id,Uniqueness,Error,
+orders,52112,O0023315,Duplicate order_id,Uniqueness,Error,
+orders,52125,O0008662,Duplicate order_id,Uniqueness,Error,
+orders,52585,O0018588,Duplicate order_id,Uniqueness,Error,
+orders,53467,O0033522,Duplicate order_id,Uniqueness,Error,
+orders,53520,O0028297,Duplicate order_id,Uniqueness,Error,
+orders,53538,O0039679,Duplicate order_id,Uniqueness,Error,
+orders,53602,O0003091,Duplicate order_id,Uniqueness,Error,
+orders,53671,O0043687,Duplicate order_id,Uniqueness,Error,
+orders,53726,O0056293,Duplicate order_id,Uniqueness,Error,
+orders,53768,O0006731,Duplicate order_id,Uniqueness,Error,
+orders,53904,O0007533,Duplicate order_id,Uniqueness,Error,
+orders,53935,O0032192,Duplicate order_id,Uniqueness,Error,
+orders,54036,O0024203,Duplicate order_id,Uniqueness,Error,
+orders,54115,O0056594,Duplicate order_id,Uniqueness,Error,
+orders,54532,O0048897,Duplicate order_id,Uniqueness,Error,
+orders,54618,O0022936,Duplicate order_id,Uniqueness,Error,
+orders,55324,O0055476,Duplicate order_id,Uniqueness,Error,
+orders,55330,O0002292,Duplicate order_id,Uniqueness,Error,
+orders,55481,O0037239,Duplicate order_id,Uniqueness,Error,
+orders,55699,O0043464,Duplicate order_id,Uniqueness,Error,
+orders,55895,O0031280,Duplicate order_id,Uniqueness,Error,
+orders,56487,O0005907,Duplicate order_id,Uniqueness,Error,
+orders,56537,O0017732,Duplicate order_id,Uniqueness,Error,
+orders,56637,O0000985,Duplicate order_id,Uniqueness,Error,
+orders,56640,O0012788,Duplicate order_id,Uniqueness,Error,
+orders,56720,O0038838,Duplicate order_id,Uniqueness,Error,
+orders,57470,O0013960,Duplicate order_id,Uniqueness,Error,
+orders,57611,O0058854,Duplicate order_id,Uniqueness,Error,
+orders,57667,O0020721,Duplicate order_id,Uniqueness,Error,
+orders,57714,O0014676,Duplicate order_id,Uniqueness,Error,
+orders,57954,O0006921,Duplicate order_id,Uniqueness,Error,
+orders,58304,O0003800,Duplicate order_id,Uniqueness,Error,
+orders,58318,O0032813,Duplicate order_id,Uniqueness,Error,
+orders,58474,O0026797,Duplicate order_id,Uniqueness,Error,
+orders,58552,O0026504,Duplicate order_id,Uniqueness,Error,
+orders,58714,O0042252,Duplicate order_id,Uniqueness,Error,
+orders,58846,O0016457,Duplicate order_id,Uniqueness,Error,
+orders,58906,O0038830,Duplicate order_id,Uniqueness,Error,
+orders,58926,O0003019,Duplicate order_id,Uniqueness,Error,
+orders,59690,O0052922,Duplicate order_id,Uniqueness,Error,
+orders,745,O0004206,Missing customer_id,Completeness,Error,
+orders,2476,O0032829,Missing customer_id,Completeness,Error,
+orders,4083,O0050667,Missing customer_id,Completeness,Error,
+orders,4681,O0052995,Missing customer_id,Completeness,Error,
+orders,5683,O0037999,Missing customer_id,Completeness,Error,
+orders,6788,O0001005,Missing customer_id,Completeness,Error,
+orders,6994,O0044368,Missing customer_id,Completeness,Error,
+orders,7801,O0030920,Missing customer_id,Completeness,Error,
+orders,8331,O0013340,Missing customer_id,Completeness,Error,
+orders,9191,O0042679,Missing customer_id,Completeness,Error,
+orders,10310,O0018141,Missing customer_id,Completeness,Error,
+orders,12788,O0029923,Missing customer_id,Completeness,Error,
+orders,14058,O0001514,Missing customer_id,Completeness,Error,
+orders,15508,O0053559,Missing customer_id,Completeness,Error,
+orders,15971,O0038420,Missing customer_id,Completeness,Error,
+orders,17447,O0007142,Missing customer_id,Completeness,Error,
+orders,20330,O0025467,Missing customer_id,Completeness,Error,
+orders,21300,O0056820,Missing customer_id,Completeness,Error,
+orders,21330,O0029237,Missing customer_id,Completeness,Error,
+orders,21373,O0058438,Missing customer_id,Completeness,Error,
+orders,21627,O0015741,Missing customer_id,Completeness,Error,
+orders,21656,O0010342,Missing customer_id,Completeness,Error,
+orders,22731,O0039047,Missing customer_id,Completeness,Error,
+orders,25313,O0029580,Missing customer_id,Completeness,Error,
+orders,26028,O0039008,Missing customer_id,Completeness,Error,
+orders,26851,O0056989,Missing customer_id,Completeness,Error,
+orders,27897,O0020525,Missing customer_id,Completeness,Error,
+orders,28841,O0027810,Missing customer_id,Completeness,Error,
+orders,29437,O0038692,Missing customer_id,Completeness,Error,
+orders,29608,O0056898,Missing customer_id,Completeness,Error,
+orders,34351,O0045436,Missing customer_id,Completeness,Error,
+orders,35611,O0059371,Missing customer_id,Completeness,Error,
+orders,35694,O0054457,Missing customer_id,Completeness,Error,
+orders,35756,O0008424,Missing customer_id,Completeness,Error,
+orders,36584,O0022607,Missing customer_id,Completeness,Error,
+orders,36622,O0043273,Missing customer_id,Completeness,Error,
+orders,36774,O0024364,Missing customer_id,Completeness,Error,
+orders,37304,O0040395,Missing customer_id,Completeness,Error,
+orders,39364,O0043586,Missing customer_id,Completeness,Error,
+orders,40845,O0023747,Missing customer_id,Completeness,Error,
+orders,40966,O0024037,Missing customer_id,Completeness,Error,
+orders,41805,O0014266,Missing customer_id,Completeness,Error,
+orders,41838,O0055787,Missing customer_id,Completeness,Error,
+orders,42482,O0004814,Missing customer_id,Completeness,Error,
+orders,42551,O0018725,Missing customer_id,Completeness,Error,
+orders,43766,O0029635,Missing customer_id,Completeness,Error,
+orders,44914,O0007020,Missing customer_id,Completeness,Error,
+orders,45735,O0001792,Missing customer_id,Completeness,Error,
+orders,46641,O0018770,Missing customer_id,Completeness,Error,
+orders,48538,O0017220,Missing customer_id,Completeness,Error,
+orders,48751,O0039578,Missing customer_id,Completeness,Error,
+orders,49992,O0029654,Missing customer_id,Completeness,Error,
+orders,52199,O0036029,Missing customer_id,Completeness,Error,
+orders,55036,O0012762,Missing customer_id,Completeness,Error,
+orders,55602,O0020010,Missing customer_id,Completeness,Error,
+orders,55816,O0018074,Missing customer_id,Completeness,Error,
+orders,55891,O0034183,Missing customer_id,Completeness,Error,
+orders,56209,O0036881,Missing customer_id,Completeness,Error,
+orders,58169,O0049302,Missing customer_id,Completeness,Error,
+orders,58351,O0048665,Missing customer_id,Completeness,Error,
+orders,476,O0057664,Missing region,Completeness,Error,
+orders,1203,O0005184,Missing region,Completeness,Error,
+orders,2583,O0005291,Missing region,Completeness,Error,
+orders,3356,O0036376,Missing region,Completeness,Error,
+orders,3444,O0020442,Missing region,Completeness,Error,
+orders,4422,O0002911,Missing region,Completeness,Error,
+orders,4602,O0020083,Missing region,Completeness,Error,
+orders,4730,O0057677,Missing region,Completeness,Error,
+orders,5290,O0028861,Missing region,Completeness,Error,
+orders,5440,O0055821,Missing region,Completeness,Error,
+orders,6715,O0043902,Missing region,Completeness,Error,
+orders,6784,O0037197,Missing region,Completeness,Error,
+orders,8300,O0040851,Missing region,Completeness,Error,
+orders,8905,O0026205,Missing region,Completeness,Error,
+orders,10001,O0054693,Missing region,Completeness,Error,
+orders,10542,O0058120,Missing region,Completeness,Error,
+orders,10672,O0024369,Missing region,Completeness,Error,
+orders,11860,O0051548,Missing region,Completeness,Error,
+orders,13201,O0051594,Missing region,Completeness,Error,
+orders,13412,O0032830,Missing region,Completeness,Error,
+orders,13784,O0002791,Missing region,Completeness,Error,
+orders,14000,O0024388,Missing region,Completeness,Error,
+orders,14025,O0050867,Missing region,Completeness,Error,
+orders,14147,O0011981,Missing region,Completeness,Error,
+orders,15397,O0049504,Missing region,Completeness,Error,
+orders,15411,O0032566,Missing region,Completeness,Error,
+orders,15849,O0023626,Missing region,Completeness,Error,
+orders,16193,O0016714,Missing region,Completeness,Error,
+orders,16754,O0055037,Missing region,Completeness,Error,
+orders,17571,O0026133,Missing region,Completeness,Error,
+orders,18448,O0010345,Missing region,Completeness,Error,
+orders,19304,O0011115,Missing region,Completeness,Error,
+orders,20237,O0015590,Missing region,Completeness,Error,
+orders,20802,O0018471,Missing region,Completeness,Error,
+orders,23413,O0038061,Missing region,Completeness,Error,
+orders,23481,O0037217,Missing region,Completeness,Error,
+orders,23573,O0025200,Missing region,Completeness,Error,
+orders,25771,O0051208,Missing region,Completeness,Error,
+orders,26915,O0030875,Missing region,Completeness,Error,
+orders,27194,O0035796,Missing region,Completeness,Error,
+orders,27315,O0005290,Missing region,Completeness,Error,
+orders,27448,O0015620,Missing region,Completeness,Error,
+orders,27582,O0038000,Missing region,Completeness,Error,
+orders,27742,O0014118,Missing region,Completeness,Error,
+orders,28102,O0029008,Missing region,Completeness,Error,
+orders,28826,O0048048,Missing region,Completeness,Error,
+orders,28956,O0029028,Missing region,Completeness,Error,
+orders,29143,O0035812,Missing region,Completeness,Error,
+orders,30647,O0030155,Missing region,Completeness,Error,
+orders,31242,O0039305,Missing region,Completeness,Error,
+orders,32315,O0035420,Missing region,Completeness,Error,
+orders,32544,O0053645,Missing region,Completeness,Error,
+orders,32612,O0043016,Missing region,Completeness,Error,
+orders,35044,O0039344,Missing region,Completeness,Error,
+orders,35655,O0054010,Missing region,Completeness,Error,
+orders,36294,O0038485,Missing region,Completeness,Error,
+orders,39260,O0031192,Missing region,Completeness,Error,
+orders,39810,O0042693,Missing region,Completeness,Error,
+orders,40634,O0059634,Missing region,Completeness,Error,
+orders,40697,O0042502,Missing region,Completeness,Error,
+orders,41526,O0056990,Missing region,Completeness,Error,
+orders,41542,O0000666,Missing region,Completeness,Error,
+orders,41604,O0023153,Missing region,Completeness,Error,
+orders,41752,O0047286,Missing region,Completeness,Error,
+orders,43164,O0019519,Missing region,Completeness,Error,
+orders,43167,O0021665,Missing region,Completeness,Error,
+orders,43585,O0035954,Missing region,Completeness,Error,
+orders,43687,O0012099,Missing region,Completeness,Error,
+orders,44707,O0054519,Missing region,Completeness,Error,
+orders,45247,O0051857,Missing region,Completeness,Error,
+orders,45924,O0018371,Missing region,Completeness,Error,
+orders,46315,O0026519,Missing region,Completeness,Error,
+orders,47342,O0044863,Missing region,Completeness,Error,
+orders,48617,O0001441,Missing region,Completeness,Error,
+orders,48841,O0041081,Missing region,Completeness,Error,
+orders,48929,O0028941,Missing region,Completeness,Error,
+orders,49154,O0000610,Missing region,Completeness,Error,
+orders,51128,O0038834,Missing region,Completeness,Error,
+orders,52292,O0042547,Missing region,Completeness,Error,
+orders,54033,O0012352,Missing region,Completeness,Error,
+orders,55909,O0003319,Missing region,Completeness,Error,
+orders,56530,O0006348,Missing region,Completeness,Error,
+orders,56938,O0030136,Missing region,Completeness,Error,
+orders,57310,O0033145,Missing region,Completeness,Error,
+orders,59242,O0056239,Missing region,Completeness,Error,
+orders,258,O0043482,Invalid order_date,Validity,Error,2026-13-45
+orders,1410,O0059323,Invalid order_date,Validity,Error,not_available
+orders,2409,O0021276,Invalid order_date,Validity,Error,31/02/2026
+orders,3859,O0011492,Invalid order_date,Validity,Error,31/02/2026
+orders,6296,O0058199,Invalid order_date,Validity,Error,not_available
+orders,7910,O0057830,Invalid order_date,Validity,Error,not_available
+orders,8139,O0055032,Invalid order_date,Validity,Error,31/02/2026
+orders,9961,O0020170,Invalid order_date,Validity,Error,not_available
+orders,13051,O0016048,Invalid order_date,Validity,Error,2026-13-45
+orders,23885,O0042977,Invalid order_date,Validity,Error,31/02/2026
+orders,24087,O0002352,Invalid order_date,Validity,Error,2026-13-45
+orders,26377,O0051684,Invalid order_date,Validity,Error,2026-13-45
+orders,27824,O0006032,Invalid order_date,Validity,Error,31/02/2026
+orders,29627,O0010360,Invalid order_date,Validity,Error,2026-13-45
+orders,32035,O0023414,Invalid order_date,Validity,Error,2026-13-45
+orders,32105,O0017484,Invalid order_date,Validity,Error,31/02/2026
+orders,33076,O0019270,Invalid order_date,Validity,Error,2026-13-45
+orders,34672,O0000390,Invalid order_date,Validity,Error,31/02/2026
+orders,34895,O0026545,Invalid order_date,Validity,Error,2026-13-45
+orders,35464,O0052815,Invalid order_date,Validity,Error,31/02/2026
+orders,36949,O0010823,Invalid order_date,Validity,Error,2026-13-45
+orders,37482,O0056722,Invalid order_date,Validity,Error,31/02/2026
+orders,38099,O0029729,Invalid order_date,Validity,Error,31/02/2026
+orders,39750,O0021719,Invalid order_date,Validity,Error,31/02/2026
+orders,39753,O0041694,Invalid order_date,Validity,Error,2026-13-45
+orders,41445,O0017096,Invalid order_date,Validity,Error,2026-13-45
+orders,41495,O0017313,Invalid order_date,Validity,Error,2026-13-45
+orders,43475,O0049014,Invalid order_date,Validity,Error,not_available
+orders,45197,O0021354,Invalid order_date,Validity,Error,31/02/2026
+orders,46914,O0025985,Invalid order_date,Validity,Error,not_available
+orders,48909,O0024140,Invalid order_date,Validity,Error,not_available
+orders,48918,O0041518,Invalid order_date,Validity,Error,2026-13-45
+orders,49030,O0036072,Invalid order_date,Validity,Error,31/02/2026
+orders,52919,O0059836,Invalid order_date,Validity,Error,not_available
+orders,53557,O0002514,Invalid order_date,Validity,Error,2026-13-45
+orders,53712,O0004414,Invalid order_date,Validity,Error,31/02/2026
+orders,54081,O0057003,Invalid order_date,Validity,Error,2026-13-45
+orders,54374,O0057272,Invalid order_date,Validity,Error,not_available
+orders,54905,O0027171,Invalid order_date,Validity,Error,not_available
+orders,59120,O0021004,Invalid order_date,Validity,Error,2026-13-45
+orders,380,O0011157,Negative revenue,Validity,Error,-674.0
+orders,1242,O0045014,Negative revenue,Validity,Error,-10281.85
+orders,1787,O0052931,Negative revenue,Validity,Error,-674.9
+orders,2623,O0052549,Negative revenue,Validity,Error,-931.5
+orders,5111,O0037784,Negative revenue,Validity,Error,-7384.0
+orders,9687,O0010810,Negative revenue,Validity,Error,-427.0
+orders,9816,O0025930,Negative revenue,Validity,Error,-4037.0
+orders,12017,O0038721,Negative revenue,Validity,Error,-6285.6
+orders,13287,O0025340,Negative revenue,Validity,Error,-396.9
+orders,15134,O0028628,Negative revenue,Validity,Error,-1572.0
+orders,15652,O0005065,Negative revenue,Validity,Error,-996.0
+orders,15943,O0040609,Negative revenue,Validity,Error,-3212.1
+orders,16289,O0058133,Negative revenue,Validity,Error,-542.0
+orders,16901,O0001845,Negative revenue,Validity,Error,-515.0
+orders,17412,O0001525,Negative revenue,Validity,Error,-486.0
+orders,18200,O0038685,Negative revenue,Validity,Error,-484.0
+orders,22583,O0007854,Negative revenue,Validity,Error,-1315.75
+orders,22785,O0042991,Negative revenue,Validity,Error,-445.55
+orders,27945,O0021749,Negative revenue,Validity,Error,-1262.55
+orders,28634,O0038553,Negative revenue,Validity,Error,-5157.0
+orders,30314,O0034112,Negative revenue,Validity,Error,-1072.0
+orders,31555,O0027088,Negative revenue,Validity,Error,-989.9
+orders,35128,O0012863,Negative revenue,Validity,Error,-931.95
+orders,36306,O0044594,Negative revenue,Validity,Error,-3212.1
+orders,36367,O0034093,Negative revenue,Validity,Error,-3191.4
+orders,37353,O0053820,Negative revenue,Validity,Error,-1004.7
+orders,37429,O0030088,Negative revenue,Validity,Error,-518.7
+orders,37955,O0058868,Negative revenue,Validity,Error,-8489.2
+orders,38990,O0022710,Negative revenue,Validity,Error,-420.3
+orders,41124,O0033463,Negative revenue,Validity,Error,-1537.1
+orders,42844,O0049679,Negative revenue,Validity,Error,-717.3
+orders,43690,O0055795,Negative revenue,Validity,Error,-8640.9
+orders,45252,O0051955,Negative revenue,Validity,Error,-506.6
+orders,45605,O0053238,Negative revenue,Validity,Error,-2004.8
+orders,46252,O0009787,Negative revenue,Validity,Error,-1560.6
+orders,49965,O0013733,Negative revenue,Validity,Error,-1093.5
+orders,50545,O0022203,Negative revenue,Validity,Error,-877.0
+orders,51416,O0003608,Negative revenue,Validity,Error,-1102.0
+orders,51594,O0048610,Negative revenue,Validity,Error,-3613.8
+orders,52299,O0030610,Negative revenue,Validity,Error,-654.0
+orders,52903,O0005165,Negative revenue,Validity,Error,-290.0
+orders,53231,O0017704,Negative revenue,Validity,Error,-2261.95
+orders,55060,O0030256,Negative revenue,Validity,Error,-642.2
+orders,55926,O0036424,Negative revenue,Validity,Error,-1397.0
+orders,57717,O0006036,Negative revenue,Validity,Error,-1157.4
+orders,2505,O0042277,Revenue does not match price x qty,Accuracy,Error,4731.0
+orders,9647,O0006943,Revenue does not match price x qty,Accuracy,Error,6496.0
+orders,10179,O0041084,Revenue does not match price x qty,Accuracy,Error,3230.0
+orders,10276,O0048861,Revenue does not match price x qty,Accuracy,Error,3187.5
+orders,10957,O0014086,Revenue does not match price x qty,Accuracy,Error,2210.0
+orders,13984,O0034122,Revenue does not match price x qty,Accuracy,Error,8550.0
+orders,20392,O0030680,Revenue does not match price x qty,Accuracy,Error,2750.0
+orders,20869,O0006632,Revenue does not match price x qty,Accuracy,Error,11691.0
+orders,20964,O0014477,Revenue does not match price x qty,Accuracy,Error,8631.0
+orders,23345,O0009626,Revenue does not match price x qty,Accuracy,Error,9000.0
+orders,23497,O0005712,Revenue does not match price x qty,Accuracy,Error,97755.0
+orders,24728,O0053550,Revenue does not match price x qty,Accuracy,Error,6774.5
+orders,26926,O0043923,Revenue does not match price x qty,Accuracy,Error,17689.0
+orders,38009,O0015395,Revenue does not match price x qty,Accuracy,Error,41260.0
+orders,40805,O0010858,Revenue does not match price x qty,Accuracy,Error,14820.0
+orders,42745,O0059523,Revenue does not match price x qty,Accuracy,Error,80424.0
+orders,49536,O0050083,Revenue does not match price x qty,Accuracy,Error,5652.5
+orders,53508,O0032886,Revenue does not match price x qty,Accuracy,Error,9656.0
+orders,54760,O0000731,Revenue does not match price x qty,Accuracy,Error,26720.0
+orders,54765,O0002099,Revenue does not match price x qty,Accuracy,Error,11075.5
+orders,160,O0055614,Non-standard region text,Validity,Error,NORTH 
+orders,518,O0031115,Non-standard region text,Validity,Error,SOUTH 
+orders,651,O0021255,Non-standard region text,Validity,Error,CENTRAL 
+orders,822,O0021607,Non-standard region text,Validity,Error,CENTRAL 
+orders,852,O0055458,Non-standard region text,Validity,Error,SOUTH 
+orders,1548,O0042555,Non-standard region text,Validity,Error,CENTRAL 
+orders,1568,O0019226,Non-standard region text,Validity,Error,NORTH 
+orders,1607,O0014617,Non-standard region text,Validity,Error,CENTRAL 
+orders,2417,O0042529,Non-standard region text,Validity,Error,WEST 
+orders,2474,O0057702,Non-standard region text,Validity,Error,NORTH 
+orders,2554,O0023827,Non-standard region text,Validity,Error,SOUTH 
+orders,3369,O0023511,Non-standard region text,Validity,Error,SOUTH 
+orders,4521,O0030141,Non-standard region text,Validity,Error,SOUTH 
+orders,4992,O0049699,Non-standard region text,Validity,Error,NORTH 
+orders,5868,O0004257,Non-standard region text,Validity,Error,WEST 
+orders,6160,O0029836,Non-standard region text,Validity,Error,WEST 
+orders,7204,O0052057,Non-standard region text,Validity,Error,EAST 
+orders,8017,O0014124,Non-standard region text,Validity,Error,NORTH 
+orders,8066,O0001180,Non-standard region text,Validity,Error,NORTH 
+orders,8342,O0007419,Non-standard region text,Validity,Error,WEST 
+orders,8674,O0027122,Non-standard region text,Validity,Error,WEST 
+orders,8989,O0020971,Non-standard region text,Validity,Error,WEST 
+orders,9550,O0052758,Non-standard region text,Validity,Error,SOUTH 
+orders,10471,O0005515,Non-standard region text,Validity,Error,NORTH 
+orders,10517,O0031788,Non-standard region text,Validity,Error,NORTH 
+orders,10639,O0053432,Non-standard region text,Validity,Error,WEST 
+orders,10798,O0018218,Non-standard region text,Validity,Error,WEST 
+orders,10844,O0028907,Non-standard region text,Validity,Error,NORTH 
+orders,11576,O0018110,Non-standard region text,Validity,Error,NORTH 
+orders,13101,O0037073,Non-standard region text,Validity,Error,SOUTH 
+orders,13167,O0016298,Non-standard region text,Validity,Error,SOUTH 
+orders,13423,O0003460,Non-standard region text,Validity,Error,WEST 
+orders,13489,O0032279,Non-standard region text,Validity,Error,SOUTH 
+orders,13983,O0020980,Non-standard region text,Validity,Error,CENTRAL 
+orders,14101,O0053952,Non-standard region text,Validity,Error,NORTH 
+orders,14180,O0024161,Non-standard region text,Validity,Error,SOUTH 
+orders,14673,O0007821,Non-standard region text,Validity,Error,NORTH 
+orders,15356,O0004085,Non-standard region text,Validity,Error,WEST 
+orders,15417,O0030363,Non-standard region text,Validity,Error,SOUTH 
+orders,16793,O0035496,Non-standard region text,Validity,Error,SOUTH 
+orders,19538,O0040537,Non-standard region text,Validity,Error,CENTRAL 
+orders,20025,O0007266,Non-standard region text,Validity,Error,NORTH 
+orders,20371,O0022694,Non-standard region text,Validity,Error,EAST 
+orders,20833,O0033746,Non-standard region text,Validity,Error,EAST 
+orders,21020,O0031927,Non-standard region text,Validity,Error,SOUTH 
+orders,22633,O0018120,Non-standard region text,Validity,Error,SOUTH 
+orders,23974,O0056776,Non-standard region text,Validity,Error,NORTH 
+orders,24248,O0025433,Non-standard region text,Validity,Error,WEST 
+orders,25452,O0045735,Non-standard region text,Validity,Error,EAST 
+orders,25454,O0048642,Non-standard region text,Validity,Error,NORTH 
+orders,25774,O0054605,Non-standard region text,Validity,Error,SOUTH 
+orders,26255,O0009177,Non-standard region text,Validity,Error,WEST 
+orders,26544,O0058166,Non-standard region text,Validity,Error,CENTRAL 
+orders,26672,O0022959,Non-standard region text,Validity,Error,NORTH 
+orders,26790,O0043208,Non-standard region text,Validity,Error,SOUTH 
+orders,27287,O0005642,Non-standard region text,Validity,Error,SOUTH 
+orders,27899,O0052625,Non-standard region text,Validity,Error,NORTH 
+orders,28389,O0038883,Non-standard region text,Validity,Error,WEST 
+orders,28706,O0043215,Non-standard region text,Validity,Error,NORTH 
+orders,29122,O0051317,Non-standard region text,Validity,Error,WEST 
+orders,29921,O0043603,Non-standard region text,Validity,Error,WEST 
+orders,30392,O0036204,Non-standard region text,Validity,Error,WEST 
+orders,31012,O0014698,Non-standard region text,Validity,Error,CENTRAL 
+orders,31189,O0012571,Non-standard region text,Validity,Error,WEST 
+orders,31699,O0007995,Non-standard region text,Validity,Error,WEST 
+orders,32103,O0049138,Non-standard region text,Validity,Error,WEST 
+orders,32175,O0056401,Non-standard region text,Validity,Error,CENTRAL 
+orders,32226,O0043390,Non-standard region text,Validity,Error,WEST 
+orders,33622,O0043394,Non-standard region text,Validity,Error,CENTRAL 
+orders,34436,O0037322,Non-standard region text,Validity,Error,WEST 
+orders,34442,O0016184,Non-standard region text,Validity,Error,SOUTH 
+orders,34456,O0010981,Non-standard region text,Validity,Error,CENTRAL 
+orders,34991,O0013786,Non-standard region text,Validity,Error,SOUTH 
+orders,36621,O0006294,Non-standard region text,Validity,Error,NORTH 
+orders,37132,O0001013,Non-standard region text,Validity,Error,NORTH 
+orders,37260,O0031921,Non-standard region text,Validity,Error,NORTH 
+orders,37660,O0011041,Non-standard region text,Validity,Error,WEST 
+orders,38609,O0038749,Non-standard region text,Validity,Error,NORTH 
+orders,39176,O0049648,Non-standard region text,Validity,Error,CENTRAL 
+orders,40333,O0010695,Non-standard region text,Validity,Error,SOUTH 
+orders,41755,O0054577,Non-standard region text,Validity,Error,SOUTH 
+orders,42002,O0039519,Non-standard region text,Validity,Error,NORTH 
+orders,42174,O0020125,Non-standard region text,Validity,Error,EAST 
+orders,42384,O0041075,Non-standard region text,Validity,Error,NORTH 
+orders,43429,O0053670,Non-standard region text,Validity,Error,NORTH 
+orders,44337,O0033892,Non-standard region text,Validity,Error,SOUTH 
+orders,44582,O0026659,Non-standard region text,Validity,Error,NORTH 
+orders,45140,O0035974,Non-standard region text,Validity,Error,WEST 
+orders,45246,O0020760,Non-standard region text,Validity,Error,SOUTH 
+orders,45904,O0046954,Non-standard region text,Validity,Error,SOUTH 
+orders,46096,O0008962,Non-standard region text,Validity,Error,SOUTH 
+orders,46254,O0040976,Non-standard region text,Validity,Error,WEST 
+orders,47178,O0032046,Non-standard region text,Validity,Error,NORTH 
+orders,48880,O0000954,Non-standard region text,Validity,Error,WEST 
+orders,49239,O0050077,Non-standard region text,Validity,Error,WEST 
+orders,49256,O0058439,Non-standard region text,Validity,Error,CENTRAL 
+orders,49289,O0016823,Non-standard region text,Validity,Error,NORTH 
+orders,49382,O0040268,Non-standard region text,Validity,Error,NORTH 
+orders,49896,O0053022,Non-standard region text,Validity,Error,WEST 
+orders,50358,O0022978,Non-standard region text,Validity,Error,EAST 
+orders,50968,O0033521,Non-standard region text,Validity,Error,WEST 
+orders,51443,O0034816,Non-standard region text,Validity,Error,EAST 
+orders,51818,O0013021,Non-standard region text,Validity,Error,SOUTH 
+orders,51953,O0023857,Non-standard region text,Validity,Error,NORTH 
+orders,52206,O0004246,Non-standard region text,Validity,Error,WEST 
+orders,52581,O0034564,Non-standard region text,Validity,Error,EAST 
+orders,52589,O0034795,Non-standard region text,Validity,Error,NORTH 
+orders,52765,O0006278,Non-standard region text,Validity,Error,WEST 
+orders,53334,O0000704,Non-standard region text,Validity,Error,WEST 
+orders,53842,O0053582,Non-standard region text,Validity,Error,WEST 
+orders,54820,O0054434,Non-standard region text,Validity,Error,SOUTH 
+orders,54866,O0059792,Non-standard region text,Validity,Error,CENTRAL 
+orders,54974,O0023599,Non-standard region text,Validity,Error,SOUTH 
+orders,55097,O0010214,Non-standard region text,Validity,Error,NORTH 
+orders,55480,O0040684,Non-standard region text,Validity,Error,NORTH 
+orders,56219,O0056303,Non-standard region text,Validity,Error,WEST 
+orders,56947,O0058360,Non-standard region text,Validity,Error,SOUTH 
+orders,57225,O0054237,Non-standard region text,Validity,Error,NORTH 
+orders,57754,O0056961,Non-standard region text,Validity,Error,NORTH 
+orders,59328,O0049522,Non-standard region text,Validity,Error,SOUTH 
+shipments,1402,S0001401,Invalid shipment status,Validity,Error,Unknown
+shipments,2026,S0002025,Invalid shipment status,Validity,Error,Unknown
+shipments,3502,S0003501,Invalid shipment status,Validity,Error,??
+shipments,6522,S0006521,Invalid shipment status,Validity,Error,Unknown
+shipments,8054,S0008053,Invalid shipment status,Validity,Error,??
+shipments,8660,S0008659,Invalid shipment status,Validity,Error,??
+shipments,9870,S0009869,Invalid shipment status,Validity,Error,Unknown
+shipments,10624,S0010623,Invalid shipment status,Validity,Error,Unknown
+shipments,11393,S0011392,Invalid shipment status,Validity,Error,??
+shipments,12159,S0012158,Invalid shipment status,Validity,Error,??
+shipments,12474,S0012473,Invalid shipment status,Validity,Error,??
+shipments,16135,S0016134,Invalid shipment status,Validity,Error,??
+shipments,19365,S0019364,Invalid shipment status,Validity,Error,??
+shipments,19515,S0019514,Invalid shipment status,Validity,Error,??
+shipments,19818,S0019817,Invalid shipment status,Validity,Error,??
+shipments,20503,S0020502,Invalid shipment status,Validity,Error,Unknown
+shipments,20705,S0020704,Invalid shipment status,Validity,Error,??
+shipments,20766,S0020765,Invalid shipment status,Validity,Error,DELIVRD
+shipments,22622,S0022621,Invalid shipment status,Validity,Error,DELIVRD
+shipments,24454,S0024453,Invalid shipment status,Validity,Error,Unknown
+shipments,24636,S0024635,Invalid shipment status,Validity,Error,DELIVRD
+shipments,27196,S0027195,Invalid shipment status,Validity,Error,??
+shipments,29193,S0029192,Invalid shipment status,Validity,Error,??
+shipments,29662,S0029661,Invalid shipment status,Validity,Error,Unknown
+shipments,30480,S0030479,Invalid shipment status,Validity,Error,Unknown
+shipments,30520,S0030519,Invalid shipment status,Validity,Error,DELIVRD
+shipments,31181,S0031180,Invalid shipment status,Validity,Error,DELIVRD
+shipments,32374,S0032373,Invalid shipment status,Validity,Error,DELIVRD
+shipments,34409,S0034408,Invalid shipment status,Validity,Error,??
+shipments,34828,S0034827,Invalid shipment status,Validity,Error,??
+shipments,36586,S0036585,Invalid shipment status,Validity,Error,DELIVRD
+shipments,39932,S0039931,Invalid shipment status,Validity,Error,Unknown
+shipments,40148,S0040147,Invalid shipment status,Validity,Error,DELIVRD
+shipments,41824,S0041823,Invalid shipment status,Validity,Error,??
+shipments,43743,S0043742,Invalid shipment status,Validity,Error,??
+shipments,44140,S0044139,Invalid shipment status,Validity,Error,DELIVRD
+shipments,44779,S0044778,Invalid shipment status,Validity,Error,Unknown
+shipments,47065,S0047064,Invalid shipment status,Validity,Error,Unknown
+shipments,47718,S0047717,Invalid shipment status,Validity,Error,??
+shipments,50983,S0050982,Invalid shipment status,Validity,Error,DELIVRD
+shipments,51243,S0051242,Invalid shipment status,Validity,Error,??
+shipments,51475,S0051474,Invalid shipment status,Validity,Error,DELIVRD
+shipments,51729,S0051728,Invalid shipment status,Validity,Error,??
+shipments,52114,S0052113,Invalid shipment status,Validity,Error,??
+shipments,53574,S0053573,Invalid shipment status,Validity,Error,Unknown
+shipments,53628,S0053627,Invalid shipment status,Validity,Error,Unknown
+shipments,54069,S0054068,Invalid shipment status,Validity,Error,DELIVRD
+shipments,56129,S0056128,Invalid shipment status,Validity,Error,Unknown
+shipments,56166,S0056165,Invalid shipment status,Validity,Error,??
+shipments,56286,S0056285,Invalid shipment status,Validity,Error,Unknown
+orders,2265,O0002547,product_id not in products,Integrity,Error,P9999
+orders,2599,O0059429,product_id not in products,Integrity,Error,P9999
+orders,3436,O0006924,product_id not in products,Integrity,Error,P9999
+orders,4102,O0006966,product_id not in products,Integrity,Error,P9999
+orders,5660,O0050708,product_id not in products,Integrity,Error,P9999
+orders,5725,O0029338,product_id not in products,Integrity,Error,P9999
+orders,11219,O0056130,product_id not in products,Integrity,Error,P9999
+orders,11638,O0000366,product_id not in products,Integrity,Error,P9999
+orders,12708,O0059785,product_id not in products,Integrity,Error,P9999
+orders,14661,O0046659,product_id not in products,Integrity,Error,P9999
+orders,17498,O0041575,product_id not in products,Integrity,Error,P9999
+orders,17789,O0009497,product_id not in products,Integrity,Error,P9999
+orders,19199,O0005035,product_id not in products,Integrity,Error,P9999
+orders,19524,O0050181,product_id not in products,Integrity,Error,P9999
+orders,19582,O0018319,product_id not in products,Integrity,Error,P9999
+orders,20493,O0047596,product_id not in products,Integrity,Error,P9999
+orders,26008,O0011019,product_id not in products,Integrity,Error,P9999
+orders,26684,O0054136,product_id not in products,Integrity,Error,P9999
+orders,28790,O0017218,product_id not in products,Integrity,Error,P9999
+orders,31526,O0054423,product_id not in products,Integrity,Error,P9999
+orders,33532,O0041778,product_id not in products,Integrity,Error,P9999
+orders,33562,O0046524,product_id not in products,Integrity,Error,P9999
+orders,35755,O0030600,product_id not in products,Integrity,Error,P9999
+orders,41658,O0016400,product_id not in products,Integrity,Error,P9999
+orders,42974,O0018333,product_id not in products,Integrity,Error,P9999
+orders,43590,O0049428,product_id not in products,Integrity,Error,P9999
+orders,46612,O0017481,product_id not in products,Integrity,Error,P9999
+orders,47286,O0000932,product_id not in products,Integrity,Error,P9999
+orders,47863,O0003133,product_id not in products,Integrity,Error,P9999
+orders,48654,O0048517,product_id not in products,Integrity,Error,P9999
+orders,51701,O0038862,product_id not in products,Integrity,Error,P9999
+orders,52787,O0047885,product_id not in products,Integrity,Error,P9999
+orders,55486,O0026664,product_id not in products,Integrity,Error,P9999
+orders,55513,O0018816,product_id not in products,Integrity,Error,P9999
+orders,59364,O0041786,product_id not in products,Integrity,Error,P9999
+shipments,2501,S0002500,Delivered before shipped,Consistency,Error,2025-12-15
+shipments,2828,S0002827,Delivered before shipped,Consistency,Error,2025-12-18
+shipments,3033,S0003032,Delivered before shipped,Consistency,Error,2025-12-20
+shipments,3161,S0003160,Delivered before shipped,Consistency,Error,2025-12-21
+shipments,3318,S0003317,Delivered before shipped,Consistency,Error,2025-12-22
+shipments,4837,S0004836,Delivered before shipped,Consistency,Error,2026-01-02
+shipments,7290,S0007289,Delivered before shipped,Consistency,Error,2026-01-18
+shipments,7977,S0007976,Delivered before shipped,Consistency,Error,2026-01-22
+shipments,9504,S0009503,Delivered before shipped,Consistency,Error,2026-02-04
+shipments,10154,S0010153,Delivered before shipped,Consistency,Error,2026-02-08
+shipments,10402,S0010401,Delivered before shipped,Consistency,Error,2026-02-10
+shipments,10641,S0010640,Delivered before shipped,Consistency,Error,2026-02-12
+shipments,11670,S0011669,Delivered before shipped,Consistency,Error,2026-02-18
+shipments,12230,S0012229,Delivered before shipped,Consistency,Error,2026-02-22
+shipments,13171,S0013170,Delivered before shipped,Consistency,Error,2026-03-03
+shipments,13418,S0013417,Delivered before shipped,Consistency,Error,2026-03-04
+shipments,14004,S0014003,Delivered before shipped,Consistency,Error,2026-03-08
+shipments,15048,S0015047,Delivered before shipped,Consistency,Error,2026-03-14
+shipments,21249,S0021248,Delivered before shipped,Consistency,Error,2026-04-28
+shipments,21385,S0021384,Delivered before shipped,Consistency,Error,2026-04-28
+shipments,22149,S0022148,Delivered before shipped,Consistency,Error,2026-05-03
+shipments,24258,S0024257,Delivered before shipped,Consistency,Error,2026-05-16
+shipments,24510,S0024509,Delivered before shipped,Consistency,Error,2026-05-18
+shipments,24997,S0024996,Delivered before shipped,Consistency,Error,2026-05-21
+shipments,25327,S0025326,Delivered before shipped,Consistency,Error,2026-05-24
+shipments,26265,S0026264,Delivered before shipped,Consistency,Error,2026-05-30
+shipments,26652,S0026651,Delivered before shipped,Consistency,Error,2026-06-01
+shipments,28751,S0028750,Delivered before shipped,Consistency,Error,2026-06-17
+shipments,32021,S0032020,Delivered before shipped,Consistency,Error,2026-07-08
+shipments,33691,S0033690,Delivered before shipped,Consistency,Error,2026-07-19
+shipments,34212,S0034211,Delivered before shipped,Consistency,Error,2026-07-20
+shipments,36001,S0036000,Delivered before shipped,Consistency,Error,2026-07-31
+shipments,37177,S0037176,Delivered before shipped,Consistency,Error,2026-08-08
+shipments,38745,S0038744,Delivered before shipped,Consistency,Error,2026-08-19
+shipments,39263,S0039262,Delivered before shipped,Consistency,Error,2026-08-22
+shipments,39858,S0039857,Delivered before shipped,Consistency,Error,2026-08-27
+shipments,39927,S0039926,Delivered before shipped,Consistency,Error,2026-08-27
+shipments,40221,S0040220,Delivered before shipped,Consistency,Error,2026-08-28
+shipments,40222,S0040221,Delivered before shipped,Consistency,Error,2026-08-29
+shipments,40408,S0040407,Delivered before shipped,Consistency,Error,2026-08-30
+shipments,40754,S0040753,Delivered before shipped,Consistency,Error,2026-09-01
+shipments,41135,S0041134,Delivered before shipped,Consistency,Error,2026-09-05
+shipments,41374,S0041373,Delivered before shipped,Consistency,Error,2026-09-06
+shipments,42228,S0042227,Delivered before shipped,Consistency,Error,2026-09-12
+shipments,43652,S0043651,Delivered before shipped,Consistency,Error,2026-09-22
+shipments,45292,S0045291,Delivered before shipped,Consistency,Error,2026-09-30
+shipments,46334,S0046333,Delivered before shipped,Consistency,Error,2026-10-05
+shipments,47588,S0047587,Delivered before shipped,Consistency,Error,2026-10-10
+shipments,49155,S0049154,Delivered before shipped,Consistency,Error,2026-10-18
+shipments,49356,S0049355,Delivered before shipped,Consistency,Error,2026-10-18
+shipments,50720,S0050719,Delivered before shipped,Consistency,Error,2026-10-26
+shipments,50917,S0050916,Delivered before shipped,Consistency,Error,2026-10-24
+shipments,53295,S0053294,Delivered before shipped,Consistency,Error,2026-11-02
+shipments,54478,S0054477,Delivered before shipped,Consistency,Error,2026-11-06
+shipments,55255,S0055254,Delivered before shipped,Consistency,Error,2026-11-12

@@ -1,0 +1,11 @@
+fault,rows_injected
+missing_customer_id,60
+missing_region,85
+invalid_order_date,40
+negative_revenue,45
+revenue_extra_zero,20
+unknown_product_id,35
+category_case_region,120
+invalid_shipment_status,50
+delivery_before_ship,55
+duplicate_order_row,150

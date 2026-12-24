@@ -1,0 +1,6 @@
+region,orders,revenue,avg_order_value,cancellation_rate_pct
+North,16202,33280067,2123,3.27
+West,15017,31526054,2173,3.39
+South,15082,31374944,2157,3.54
+East,7691,16201730,2173,3.06
+Central,5770,11835785,2117,3.12

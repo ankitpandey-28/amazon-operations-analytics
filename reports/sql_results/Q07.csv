@@ -1,0 +1,13 @@
+region,partner_name,shipments_due,on_time_pct
+East,Cargonaut Freight,1444,83.7
+East,UrbanHop Last-Mile,1020,87.4
+East,SwiftLine Logistics,836,87.6
+East,TrailFast Delivery,1049,88.0
+East,Meridian Couriers,1952,88.0
+East,BlueRoute Express,1021,88.5
+West,Cargonaut Freight,827,89.7
+North,Cargonaut Freight,1195,90.4
+West,SwiftLine Logistics,6231,91.3
+Central,Cargonaut Freight,689,92.0
+South,Cargonaut Freight,803,92.7
+West,TrailFast Delivery,1158,93.2

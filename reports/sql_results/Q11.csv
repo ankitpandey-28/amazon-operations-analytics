@@ -1,0 +1,12 @@
+category,product_id,product_name,revenue
+Beauty,P0341,Skincare item 0341,153349
+Books,P0160,Children item 0160,81179
+Books,P0265,Academic item 0265,75348
+Books,P0013,Academic item 0013,75132
+Fashion,P0198,Menswear item 0198,635572
+Grocery,P0179,Snacks item 0179,144545
+Home & Kitchen,P0185,Appliances item 0185,724808
+Home & Kitchen,P0024,Storage item 0024,644026
+Home & Kitchen,P0437,Appliances item 0437,571388
+Sports & Toys,P0245,Toys item 0245,190940
+Sports & Toys,P0462,Outdoor item 0462,177648

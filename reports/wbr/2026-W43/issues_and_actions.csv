@@ -1,0 +1,3 @@
+severity,kpi,issue,action,owner,due
+High,Late Dispatch Rate,"Late Dispatch Rate is 7.5% against a target of 5.0% (last week 3.7%). Largest contributor: Kolkata FC at 38.7%, against 5.8% over the previous 8 weeks (a clear change from recent weeks). The Festive season was running this week.",Review pick and pack staffing at Kolkata FC and add a shift until late dispatch is back under target.,Warehouse operations manager,02 Nov 2026
+High,Backlog Orders,"Backlog Orders is 240 against a target of 150 (last week 145). Largest contributor: Kolkata FC at 82, against 16 over the previous 8 weeks. The Festive season was running this week.","Clear orders older than 1 day at Kolkata FC first, and use overflow capacity at a nearby site.",Warehouse operations manager,02 Nov 2026

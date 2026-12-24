@@ -1,0 +1,5 @@
+payment_method,orders,cancel_rate_pct,changed_mind,better_price,too_slow,out_of_stock
+Cash on Delivery,14514,4.19,234,120,110,58
+UPI,26264,3.17,294,176,154,79
+Net Banking,4080,3.06,38,26,23,14
+Card,14904,2.83,124,96,73,52

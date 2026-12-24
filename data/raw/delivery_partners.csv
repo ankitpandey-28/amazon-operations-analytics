@@ -1,0 +1,7 @@
+partner_id,partner_name,service_type
+DP01,SwiftLine Logistics,Express
+DP02,BlueRoute Express,Express
+DP03,Meridian Couriers,Standard
+DP04,TrailFast Delivery,Standard
+DP05,UrbanHop Last-Mile,Standard
+DP06,Cargonaut Freight,Economy

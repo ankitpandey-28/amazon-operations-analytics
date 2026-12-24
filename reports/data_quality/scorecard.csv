@@ -1,0 +1,3 @@
+stage,total_records,valid_records,invalid_records,valid_rate,checks_run,checks_failed,status
+raw,133438,132778,660,0.9950538827020788,38,10,PASS WITH WARNINGS
+cleaned,133031,132971,60,0.9995489773060414,38,1,PASS WITH WARNINGS

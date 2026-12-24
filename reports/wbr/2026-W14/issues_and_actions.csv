@@ -1,0 +1,2 @@
+severity,kpi,issue,action,owner,due
+High,Order Cancellation Rate,"Order Cancellation Rate is 4.1% against a target of 4.0% (last week 2.3%). Largest contributor: Ahmedabad FC / Fashion at 14.3%, against 1.5% over the previous 8 weeks (a clear change from recent weeks).","Check stock and cancellation reasons for Ahmedabad FC / Fashion, and re-route orders if stock is short.",Inventory manager,13 Apr 2026

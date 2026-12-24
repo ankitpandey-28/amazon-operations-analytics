@@ -1,0 +1,2 @@
+severity,kpi,issue,action,owner,due
+Medium,Order Cancellation Rate,"Order Cancellation Rate is 4.6% against a target of 4.0% (last week 4.5%). Largest contributor: Bengaluru FC / Home & Kitchen at 36.0%, against 13.5% over the previous 8 weeks (a clear change from recent weeks).","Check stock and cancellation reasons for Bengaluru FC / Home & Kitchen, and re-route orders if stock is short.",Inventory manager,06 Jul 2026

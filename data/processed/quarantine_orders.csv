@@ -1,0 +1,281 @@
+order_id,customer_id,product_id,warehouse_id,region,order_date,quantity,unit_price,discount_pct,gross_amount,discount_amount,net_amount,payment_method,is_cancelled,cancel_date,cancel_reason,is_returned,return_date,return_reason,order_status,quarantine_reason
+O0057978,C003276,P0032,WH07,East,2026-11-21,3,441.0,0.0,1323.0,0.0,1323.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0018505,C006395,P0136,WH05,South,2026-04-07,2,1324.0,0.1,2648.0,264.8,2383.2,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0016694,C009730,P0015,WH08,Central,2026-03-26,1,11605.0,0.0,11605.0,0.0,11605.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0000935,C001043,P0094,WH05,South,2025-12-07,2,1979.0,0.0,3958.0,0.0,3958.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0010500,C007945,P0036,WH06,South,2026-02-11,1,9601.0,0.0,9601.0,0.0,9601.0,UPI,0,,,1,2026-02-21,Not as described,Returned,Exact duplicate row
+O0006742,C013743,P0310,WH06,South,2026-01-18,2,832.0,0.0,1664.0,0.0,1664.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0017025,C008263,P0192,WH07,East,2026-03-28,1,1725.0,0.0,1725.0,0.0,1725.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0058837,C010307,P0422,WH04,West,2026-11-26,1,1267.0,0.1,1267.0,126.7,1140.3,Net Banking,0,,,0,,,Delivered,Exact duplicate row
+O0032524,C014293,P0074,WH05,South,2026-07-08,2,465.0,0.1,930.0,93.0,837.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0008580,C013438,P0101,WH04,West,2026-01-29,1,1453.0,0.1,1453.0,145.3,1307.7,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0013196,C000568,P0252,WH02,North,2026-03-02,2,991.0,0.0,1982.0,0.0,1982.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0042042,C004826,P0233,WH04,West,2026-09-04,2,1421.0,0.1,2842.0,284.2,2557.8,Card,0,,,0,,,Delivered,Exact duplicate row
+O0051988,C002274,P0396,WH07,East,2026-10-25,1,800.0,0.15,800.0,120.0,680.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0058667,C005805,P0253,WH03,West,2026-11-25,1,6484.0,0.0,6484.0,0.0,6484.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0030760,C011890,P0019,WH01,North,2026-06-27,3,813.0,0.05,2439.0,121.95,2317.05,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0011927,C006549,P0230,WH06,South,2026-02-21,1,308.0,0.15,308.0,46.2,261.8,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0003232,C009245,P0123,WH04,West,2025-12-23,1,972.0,0.1,972.0,97.2,874.8,Net Banking,0,,,0,,,Delivered,Exact duplicate row
+O0012820,C013758,P0269,WH03,West,2026-02-27,1,1329.0,0.0,1329.0,0.0,1329.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0003889,C011448,P0113,WH01,North,2025-12-28,1,6164.0,0.05,6164.0,308.2,5855.8,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0021794,C013012,P0164,WH05,South,2026-04-30,1,1721.0,0.0,1721.0,0.0,1721.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0035210,C010020,P0379,WH06,South,2026-07-23,1,3351.0,0.25,3351.0,837.75,2513.25,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0003283,C001287,P0179,WH04,West,2025-12-24,1,1057.0,0.0,1057.0,0.0,1057.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0017935,C004946,P0328,WH07,East,2026-04-04,2,396.0,0.1,792.0,79.2,712.8,Net Banking,0,,,0,,,Delivered,Exact duplicate row
+O0007689,C013156,P0068,WH07,East,2026-01-23,1,526.0,0.1,526.0,52.6,473.4,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0054684,C002411,P0354,WH05,South,2026-11-04,1,224.0,0.05,224.0,11.2,212.8,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0007403,C010028,P0255,WH02,North,2026-01-22,1,1588.0,0.2,1588.0,317.6,1270.4,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0059677,C013347,P0424,WH07,East,2026-12-01,2,257.0,0.05,514.0,25.7,488.3,Net Banking,0,,,0,,,Shipped,Exact duplicate row
+O0042777,C002233,P0382,WH02,North,2026-09-09,1,631.0,0.0,631.0,0.0,631.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0030634,C012090,P0464,WH05,South,2026-06-26,1,1435.0,0.0,1435.0,0.0,1435.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0045041,C000673,P0435,WH08,Central,2026-09-24,1,3559.0,0.05,3559.0,177.95,3381.05,Card,0,,,0,,,Delivered,Exact duplicate row
+O0007790,C008567,P0260,WH07,East,2026-01-24,1,6641.0,0.05,6641.0,332.05,6308.95,Card,0,,,0,,,Delivered,Exact duplicate row
+O0055115,C006497,P0277,WH04,West,2026-11-05,2,503.0,0.15,1006.0,150.9,855.1,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0026122,C010120,P0324,WH03,West,2026-05-27,1,1433.0,0.1,1433.0,143.3,1289.7,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0002370,C002895,P0191,WH08,Central,2025-12-17,1,726.0,0.05,726.0,36.3,689.7,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0008971,C006746,P0175,WH01,North,2026-01-31,1,801.0,0.0,801.0,0.0,801.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0005750,C009478,P0354,WH06,South,2026-01-11,1,224.0,0.0,224.0,0.0,224.0,UPI,0,,,1,2026-01-20,No longer needed,Returned,Exact duplicate row
+O0059606,C007145,P0333,WH07,East,2026-11-30,1,407.0,0.15,407.0,61.05,345.95,UPI,0,,,0,,,Shipped,Exact duplicate row
+O0054297,C009090,P0375,WH04,West,2026-11-02,1,547.0,0.05,547.0,27.35,519.65,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0001934,C003032,P0062,WH06,North,2025-12-14,1,257.0,0.1,257.0,25.7,231.3,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0020472,C007122,P0249,WH01,North,2026-04-21,1,548.0,0.0,548.0,0.0,548.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0058995,C014533,P0190,WH06,South,2026-11-27,1,5465.0,0.05,5465.0,273.25,5191.75,Card,0,,,0,,,Delivered,Exact duplicate row
+O0055318,C011658,P0477,WH06,South,2026-11-06,1,8936.0,0.15,8936.0,1340.4,7595.6,Card,0,,,0,,,Delivered,Exact duplicate row
+O0044821,C008521,P0247,WH05,South,2026-09-23,2,1257.0,0.05,2514.0,125.7,2388.3,Card,0,,,0,,,Delivered,Exact duplicate row
+O0048454,C007058,P0097,WH01,North,2026-10-10,1,674.0,0.15,674.0,101.1,572.9,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0013841,C011279,P0044,WH03,West,2026-03-07,1,1182.0,0.0,1182.0,0.0,1182.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0028462,C009419,P0167,WH05,South,2026-06-11,1,233.0,0.05,233.0,11.65,221.35,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0039724,C001024,P0234,WH06,South,2026-08-20,1,1572.0,0.05,1572.0,78.6,1493.4,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0041322,C013845,P0218,WH05,South,2026-08-30,1,9227.0,0.15,9227.0,1384.05,7842.95,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0044195,C010421,P0234,WH02,North,2026-09-19,2,1572.0,0.0,3144.0,0.0,3144.0,UPI,0,,,1,2026-09-30,Not as described,Returned,Exact duplicate row
+O0041980,C011426,P0372,WH05,South,2026-09-04,1,9018.0,0.0,9018.0,0.0,9018.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0045506,C000403,P0362,WH07,East,2026-09-27,2,350.0,0.0,700.0,0.0,700.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0040354,C007956,P0194,WH03,South,2026-08-24,2,990.0,0.1,1980.0,198.0,1782.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0032296,C002038,P0453,WH02,North,2026-07-07,1,705.0,0.1,705.0,70.5,634.5,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0018801,C000587,P0429,WH02,North,2026-04-10,1,733.0,0.0,733.0,0.0,733.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0019663,C003552,P0395,WH06,South,2026-04-16,2,1033.0,0.05,2066.0,103.3,1962.7,Card,0,,,0,,,Delivered,Exact duplicate row
+O0013727,C005916,P0405,WH06,South,2026-03-06,1,280.0,0.0,280.0,0.0,280.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0008273,C008973,P0148,WH07,East,2026-01-26,1,3540.0,0.0,3540.0,0.0,3540.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0019817,C002585,P0264,WH01,North,2026-04-17,1,501.0,0.05,501.0,25.05,475.95,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0041034,C014837,P0468,WH05,South,2026-08-28,1,371.0,0.0,371.0,0.0,371.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0050987,C009798,P0183,WH04,West,2026-10-21,1,6777.0,0.1,6777.0,677.7,6099.3,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0020207,C014575,P0372,WH03,West,2026-04-19,1,9018.0,0.1,9018.0,901.8,8116.2,Card,0,,,0,,,Delivered,Exact duplicate row
+O0043427,C012239,P0270,WH08,Central,2026-09-14,1,336.0,0.05,336.0,16.8,319.2,Card,0,,,0,,,Delivered,Exact duplicate row
+O0045949,C003859,P0138,WH05,South,2026-09-29,1,841.0,0.05,841.0,42.05,798.95,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0049192,C014268,P0456,WH07,East,2026-10-14,1,5157.0,0.15,5157.0,773.55,4383.45,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0004093,C002324,P0267,WH01,North,2025-12-30,1,5282.0,0.0,5282.0,0.0,5282.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0000579,C008917,P0162,WH03,South,2025-12-04,1,9845.0,0.0,9845.0,0.0,9845.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0023819,C005500,P0022,WH02,North,2026-05-11,1,5453.0,0.1,5453.0,545.3,4907.7,Card,0,,,0,,,Delivered,Exact duplicate row
+O0005418,C008270,P0247,WH04,West,2026-01-09,1,1257.0,0.0,1257.0,0.0,1257.0,Card,0,,,1,2026-01-21,Not as described,Returned,Exact duplicate row
+O0057295,C008166,P0289,WH06,South,2026-11-16,1,1499.0,0.0,1499.0,0.0,1499.0,Cash on Delivery,0,,,1,2026-11-28,Wrong size or fit,Returned,Exact duplicate row
+O0033509,C003277,P0163,WH04,West,2026-07-14,1,1719.0,0.0,1719.0,0.0,1719.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0041483,C007848,P0247,WH04,West,2026-08-31,1,1257.0,0.05,1257.0,62.85,1194.15,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0016572,C010439,P0202,WH08,Central,2026-03-25,1,389.0,0.1,389.0,38.9,350.1,Card,0,,,0,,,Delivered,Exact duplicate row
+O0050964,C007462,P0279,WH06,South,2026-10-21,2,389.0,0.25,778.0,194.5,583.5,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0005765,C011888,P0114,WH01,North,2026-01-11,1,812.0,0.05,812.0,40.6,771.4,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0039006,C002213,P0373,WH07,East,2026-08-15,1,1182.0,0.1,1182.0,118.2,1063.8,Net Banking,0,,,0,,,Delivered,Exact duplicate row
+O0046898,C008360,P0422,WH02,North,2026-10-03,1,1267.0,0.15,1267.0,190.05,1076.95,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0015468,C001139,P0363,WH01,North,2026-03-18,2,438.0,0.15,876.0,131.4,744.6,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0055011,C008841,P0065,WH02,North,2026-11-05,1,1057.0,0.15,1057.0,158.55,898.45,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0018893,C012337,P0209,WH01,North,2026-04-10,1,161.0,0.0,161.0,0.0,161.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0023505,C008371,P0314,WH03,West,2026-05-10,2,428.0,0.05,856.0,42.8,813.2,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0035795,C002011,P0178,WH02,North,2026-07-26,1,1227.0,0.2,1227.0,245.4,981.6,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0057034,C011560,P0030,WH05,South,2026-11-15,1,1219.0,0.0,1219.0,0.0,1219.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0010540,C009724,P0366,WH03,West,2026-02-12,1,1305.0,0.1,1305.0,130.5,1174.5,Card,0,,,1,2026-02-24,Defective or damaged,Returned,Exact duplicate row
+O0021726,C006609,P0382,WH01,North,2026-04-29,1,631.0,0.1,631.0,63.1,567.9,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0018239,C011862,P0284,WH08,Central,2026-04-06,1,501.0,0.1,501.0,50.1,450.9,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0022103,C007199,P0447,WH06,South,2026-05-02,2,358.0,0.0,716.0,0.0,716.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0051035,C003020,P0001,WH01,North,2026-10-21,1,5123.0,0.05,5123.0,256.15,4866.85,Card,0,,,0,,,Delivered,Exact duplicate row
+O0027351,C002815,P0035,WH01,North,2026-06-04,2,498.0,0.0,996.0,0.0,996.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0037304,C004524,P0183,WH07,East,2026-08-05,1,6777.0,0.05,6777.0,338.85,6438.15,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0032060,C005240,P0008,WH08,South,2026-07-05,1,11671.0,0.0,11671.0,0.0,11671.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0043920,C009109,P0192,WH07,East,2026-09-17,2,1725.0,0.05,3450.0,172.5,3277.5,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0030165,C004001,P0096,WH06,South,2026-06-23,3,918.0,0.0,2754.0,0.0,2754.0,UPI,1,2026-06-23,Changed mind,0,,,Cancelled,Exact duplicate row
+O0018615,C006352,P0226,WH08,Central,2026-04-08,1,1918.0,0.15,1918.0,287.7,1630.3,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0031781,C000186,P0367,WH08,South,2026-07-03,2,1389.0,0.1,2778.0,277.8,2500.2,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0056345,C009010,P0386,WH01,North,2026-11-10,1,4561.0,0.0,4561.0,0.0,4561.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0025941,C011194,P0435,WH06,South,2026-05-26,1,3559.0,0.05,3559.0,177.95,3381.05,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0041162,C006020,P0143,WH08,Central,2026-08-29,1,1189.0,0.1,1189.0,118.9,1070.1,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0053302,C004110,P0289,WH04,West,2026-10-30,1,1499.0,0.25,1499.0,374.75,1124.25,Card,0,,,0,,,Delivered,Exact duplicate row
+O0049848,C012136,P0137,WH03,West,2026-10-17,3,522.0,0.2,1566.0,313.2,1252.8,Card,0,,,0,,,Delivered,Exact duplicate row
+O0050871,C003234,P0241,WH01,North,2026-10-21,2,1691.0,0.05,3382.0,169.1,3212.9,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0049050,C003620,P0115,WH08,Central,2026-10-13,2,2381.0,0.2,4762.0,952.4,3809.6,Card,0,,,0,,,Delivered,Exact duplicate row
+O0001818,C009327,P0037,WH02,South,2025-12-13,1,1336.0,0.0,1336.0,0.0,1336.0,Net Banking,1,2025-12-13,Ordered by mistake,0,,,Cancelled,Exact duplicate row
+O0043120,C002708,P0109,WH02,North,2026-09-12,1,621.0,0.0,621.0,0.0,621.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0036919,C000865,P0328,WH01,North,2026-08-02,1,396.0,0.05,396.0,19.8,376.2,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0041346,C008804,P0003,WH01,North,2026-08-30,1,1997.0,0.1,1997.0,199.7,1797.3,Card,0,,,0,,,Delivered,Exact duplicate row
+O0051874,C003773,P0335,WH05,South,2026-10-24,1,547.0,0.15,547.0,82.05,464.95,Card,0,,,0,,,Delivered,Exact duplicate row
+O0030727,C007445,P0074,WH01,North,2026-06-26,1,465.0,0.0,465.0,0.0,465.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0041386,C007085,P0415,WH05,South,2026-08-31,1,1099.0,0.0,1099.0,0.0,1099.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0024321,C012605,P0390,WH02,North,2026-05-15,1,325.0,0.0,325.0,0.0,325.0,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0031347,C011697,P0456,WH05,South,2026-07-01,1,5157.0,0.0,5157.0,0.0,5157.0,Net Banking,0,,,0,,,Delivered,Exact duplicate row
+O0023315,C013128,P0188,WH05,South,2026-05-09,1,462.0,0.15,462.0,69.3,392.7,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0008662,C014748,P0316,WH03,West,2026-01-29,1,2949.0,0.0,2949.0,0.0,2949.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0018588,C013762,P0303,WH04,West,2026-04-08,1,1286.0,0.05,1286.0,64.3,1221.7,UPI,0,,,1,2026-04-13,Arrived late,Returned,Exact duplicate row
+O0033522,C008257,P0239,WH05,South,2026-07-14,1,7689.0,0.0,7689.0,0.0,7689.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0028297,C006315,P0044,WH06,South,2026-06-10,3,1182.0,0.1,3546.0,354.6,3191.4,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0039679,C014972,P0143,WH06,South,2026-08-19,1,1189.0,0.05,1189.0,59.45,1129.55,Net Banking,0,,,0,,,Delivered,Exact duplicate row
+O0003091,C004172,P0446,WH05,South,2025-12-22,1,555.0,0.05,555.0,27.75,527.25,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0043687,C007703,P0150,WH06,South,2026-09-15,1,2479.0,0.0,2479.0,0.0,2479.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0056293,C000608,P0198,WH02,North,2026-11-10,1,2292.0,0.1,2292.0,229.2,2062.8,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0006731,C005045,P0267,WH02,North,2026-01-18,1,5282.0,0.1,5282.0,528.2,4753.8,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0007533,C000309,P0191,WH01,North,2026-01-22,1,726.0,0.25,726.0,181.5,544.5,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0032192,C014151,P0278,WH03,West,2026-07-06,1,950.0,0.05,950.0,47.5,902.5,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0024203,C005549,P0288,WH06,South,2026-05-14,1,9281.0,0.05,9281.0,464.05,8816.95,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0056594,C012054,P0030,WH04,West,2026-11-12,1,1219.0,0.15,1219.0,182.85,1036.15,Card,1,2026-11-12,Found better price,0,,,Cancelled,Exact duplicate row
+O0048897,C013723,P0234,WH05,South,2026-10-12,2,1572.0,0.05,3144.0,157.2,2986.8,Card,0,,,0,,,Delivered,Exact duplicate row
+O0022936,C006921,P0165,WH05,South,2026-05-07,1,435.0,0.25,435.0,108.75,326.25,Net Banking,0,,,0,,,Delivered,Exact duplicate row
+O0055476,C007709,P0264,WH03,West,2026-11-07,1,501.0,0.25,501.0,125.25,375.75,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0002292,C007030,P0421,WH07,East,2025-12-17,1,10823.0,0.05,10823.0,541.15,10281.85,Card,0,,,0,,,Delivered,Exact duplicate row
+O0037239,C014358,P0248,WH08,Central,2026-08-04,1,1877.0,0.0,1877.0,0.0,1877.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0043464,C005561,P0029,WH05,Central,2026-09-14,1,7723.0,0.0,7723.0,0.0,7723.0,Net Banking,0,,,0,,,Delivered,Exact duplicate row
+O0031280,C003232,P0205,WH01,North,2026-06-30,2,2200.0,0.0,4400.0,0.0,4400.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0005907,C011534,P0133,WH06,South,2026-01-12,1,1066.0,0.05,1066.0,53.3,1012.7,Net Banking,0,,,0,,,Delivered,Exact duplicate row
+O0017732,C000494,P0344,WH03,West,2026-04-02,1,6614.0,0.05,6614.0,330.7,6283.3,UPI,0,,,1,2026-04-06,Defective or damaged,Returned,Exact duplicate row
+O0000985,C001725,P0217,WH05,West,2025-12-07,1,804.0,0.0,804.0,0.0,804.0,UPI,1,2025-12-09,Ordered by mistake,0,,,Cancelled,Exact duplicate row
+O0012788,C009306,P0460,WH03,West,2026-02-27,1,671.0,0.05,671.0,33.55,637.45,Card,0,,,0,,,Delivered,Exact duplicate row
+O0038838,C009186,P0322,WH08,Central,2026-08-14,2,315.0,0.05,630.0,31.5,598.5,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0013960,C006936,P0127,WH06,South,2026-03-07,1,4894.0,0.1,4894.0,489.4,4404.6,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0058854,C000447,P0034,WH08,Central,2026-11-26,1,422.0,0.1,422.0,42.2,379.8,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0020721,C005246,P0263,WH05,South,2026-04-23,1,515.0,0.0,515.0,0.0,515.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0014676,C007482,P0317,WH08,Central,2026-03-12,2,492.0,0.0,984.0,0.0,984.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0006921,C000848,P0061,WH06,South,2026-01-19,2,691.0,0.25,1382.0,345.5,1036.5,UPI,0,,,0,,,Delivered,Exact duplicate row
+O0003800,C004801,P0232,WH03,West,2025-12-28,1,6409.0,0.1,6409.0,640.9,5768.1,Card,0,,,0,,,Delivered,Exact duplicate row
+O0032813,C000683,P0374,WH01,North,2026-07-10,2,1136.0,0.0,2272.0,0.0,2272.0,Cash on Delivery,1,2026-07-11,Found better price,0,,,Cancelled,Exact duplicate row
+O0026797,C003920,P0376,WH04,West,2026-05-31,2,599.0,0.1,1198.0,119.8,1078.2,Card,0,,,0,,,Delivered,Exact duplicate row
+O0026504,C011703,P0063,WH01,North,2026-05-29,3,792.0,0.0,2376.0,0.0,2376.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0042252,C009651,P0253,WH07,East,2026-09-06,1,6484.0,0.05,6484.0,324.2,6159.8,Card,0,,,0,,,Delivered,Exact duplicate row
+O0016457,C004739,P0368,WH06,North,2026-03-24,1,385.0,0.15,385.0,57.75,327.25,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0038830,C008451,P0374,WH08,Central,2026-08-14,1,1136.0,0.15,1136.0,170.4,965.6,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0003019,C011003,P0408,WH07,East,2025-12-22,3,877.0,0.0,2631.0,0.0,2631.0,Cash on Delivery,0,,,0,,,Delivered,Exact duplicate row
+O0052922,C002674,P0319,WH03,West,2026-10-28,1,665.0,0.2,665.0,133.0,532.0,Card,0,,,0,,,Delivered,Exact duplicate row
+O0043482,C014161,P0138,WH04,West,2026-13-45,2,841.0,0.05,1682.0,84.1,1597.9,UPI,0,,,0,,,Delivered,Invalid order date
+O0059323,C008069,P0023,WH01,North,not_available,3,1631.0,0.05,4893.0,244.65,4648.35,Cash on Delivery,0,,,0,,,Shipped,Invalid order date
+O0021276,C006807,P0109,WH05,South,31/02/2026,1,621.0,0.05,621.0,31.05,589.95,Card,0,,,0,,,Delivered,Invalid order date
+O0011492,C004279,P0172,WH04,West,31/02/2026,1,385.0,0.15,385.0,57.75,327.25,UPI,0,,,0,,,Delivered,Invalid order date
+O0058199,C011656,P0446,WH05,South,not_available,1,555.0,0.1,555.0,55.5,499.5,Card,0,,,0,,,Delivered,Invalid order date
+O0057830,C009279,P0137,WH03,West,not_available,2,522.0,0.0,1044.0,0.0,1044.0,UPI,0,,,0,,,Delivered,Invalid order date
+O0055032,C003007,P0402,WH06,South,31/02/2026,2,1504.0,0.05,3008.0,150.4,2857.6,UPI,0,,,0,,,Delivered,Invalid order date
+O0020170,C010951,P0340,WH04,West,not_available,2,435.0,0.0,870.0,0.0,870.0,Cash on Delivery,0,,,0,,,Delivered,Invalid order date
+O0016048,C004287,P0334,WH08,Central,2026-13-45,1,826.0,0.1,826.0,82.6,743.4,UPI,0,,,0,,,Delivered,Invalid order date
+O0042977,C013393,P0315,WH07,East,31/02/2026,1,1645.0,0.05,1645.0,82.25,1562.75,UPI,0,,,0,,,Delivered,Invalid order date
+O0002352,C005680,P0101,WH03,West,2026-13-45,1,1453.0,0.1,1453.0,145.3,1307.7,UPI,0,,,0,,,Delivered,Invalid order date
+O0051684,C003038,P0253,WH01,North,2026-13-45,1,6484.0,0.05,6484.0,324.2,6159.8,Card,0,,,0,,,Delivered,Invalid order date
+O0006032,C014901,P0405,WH07,East,31/02/2026,2,280.0,0.1,560.0,56.0,504.0,UPI,0,,,0,,,Delivered,Invalid order date
+O0010360,C005307,P0017,WH08,Central,2026-13-45,1,956.0,0.0,956.0,0.0,956.0,Card,0,,,0,,,Delivered,Invalid order date
+O0023414,C010980,P0289,WH06,South,2026-13-45,2,1499.0,0.2,2998.0,599.6,2398.4,Cash on Delivery,0,,,0,,,Delivered,Invalid order date
+O0017484,C000518,P0107,WH06,South,31/02/2026,1,1596.0,0.0,1596.0,0.0,1596.0,Card,0,,,1,2026-04-10,Defective or damaged,Returned,Invalid order date
+O0019270,C000093,P0465,WH03,West,2026-13-45,1,1334.0,0.0,1334.0,0.0,1334.0,Card,0,,,1,2026-04-18,Not as described,Returned,Invalid order date
+O0000390,C005612,P0269,WH06,South,31/02/2026,1,1329.0,0.0,1329.0,0.0,1329.0,Cash on Delivery,0,,,0,,,Delivered,Invalid order date
+O0026545,C002226,P0338,WH01,North,2026-13-45,1,1336.0,0.05,1336.0,66.8,1269.2,UPI,0,,,0,,,Delivered,Invalid order date
+O0052815,C007875,P0453,WH05,South,31/02/2026,1,705.0,0.25,705.0,176.25,528.75,Cash on Delivery,0,,,0,,,Delivered,Invalid order date
+O0010823,C008917,P0206,WH05,South,2026-13-45,1,1397.0,0.0,1397.0,0.0,1397.0,UPI,1,2026-02-14,Found better price,0,,,Cancelled,Invalid order date
+O0056722,C008281,P0470,WH03,West,31/02/2026,1,10709.0,0.05,10709.0,535.45,10173.55,UPI,0,,,0,,,Delivered,Invalid order date
+O0029729,C007155,P0109,WH03,East,31/02/2026,1,621.0,0.05,621.0,31.05,589.95,UPI,0,,,0,,,Delivered,Invalid order date
+O0021719,C006930,P0207,WH08,Central,31/02/2026,2,575.0,0.0,1150.0,0.0,1150.0,Cash on Delivery,1,2026-04-29,Delivery too slow,0,,,Cancelled,Invalid order date
+O0041694,C005806,P0050,WH05,South,2026-13-45,1,10833.0,0.1,10833.0,1083.3,9749.7,UPI,0,,,0,,,Delivered,Invalid order date
+O0017096,C006467,P0436,WH07,North,2026-13-45,1,1022.0,0.0,1022.0,0.0,1022.0,Cash on Delivery,0,,,0,,,Delivered,Invalid order date
+O0017313,C008423,P0298,WH05,South,2026-13-45,1,781.0,0.15,781.0,117.15,663.85,Net Banking,0,,,0,,,Delivered,Invalid order date
+O0049014,C003197,P0427,WH07,South,not_available,1,1214.0,0.2,1214.0,242.8,971.2,Net Banking,0,,,0,,,Delivered,Invalid order date
+O0021354,C012101,P0243,WH01,North,31/02/2026,1,961.0,0.0,961.0,0.0,961.0,Card,0,,,0,,,Delivered,Invalid order date
+O0025985,C008759,P0351,WH03,West,not_available,1,10290.0,0.1,10290.0,1029.0,9261.0,Cash on Delivery,0,,,0,,,Delivered,Invalid order date
+O0024140,C001607,P0298,WH08,Central,not_available,1,781.0,0.05,781.0,39.05,741.95,Card,0,,,0,,,Delivered,Invalid order date
+O0041518,C013937,P0152,WH07,East,2026-13-45,1,380.0,0.1,380.0,38.0,342.0,UPI,0,,,0,,,Delivered,Invalid order date
+O0036072,C003434,P0132,WH01,North,31/02/2026,3,405.0,0.15,1215.0,182.25,1032.75,Cash on Delivery,0,,,0,,,Delivered,Invalid order date
+O0059836,C004652,P0281,WH07,East,not_available,1,7598.0,0.0,7598.0,0.0,7598.0,UPI,0,,,0,,,Processing,Invalid order date
+O0002514,C007405,P0369,WH06,South,2026-13-45,1,544.0,0.1,544.0,54.4,489.6,Card,0,,,0,,,Delivered,Invalid order date
+O0004414,C000944,P0001,WH03,West,31/02/2026,1,5123.0,0.05,5123.0,256.15,4866.85,UPI,0,,,0,,,Delivered,Invalid order date
+O0057003,C002559,P0054,WH02,West,2026-13-45,1,489.0,0.15,489.0,73.35,415.65,Cash on Delivery,0,,,0,,,Delivered,Invalid order date
+O0057272,C012219,P0143,WH08,Central,not_available,1,1189.0,0.0,1189.0,0.0,1189.0,UPI,0,,,0,,,Delivered,Invalid order date
+O0027171,C006611,P0302,WH05,South,not_available,1,7005.0,0.05,7005.0,350.25,6654.75,UPI,0,,,0,,,Delivered,Invalid order date
+O0021004,C008086,P0047,WH07,East,2026-13-45,3,712.0,0.1,2136.0,213.6,1922.4,Card,0,,,0,,,Delivered,Invalid order date
+O0002547,C011772,P9999,WH04,West,2025-12-19,1,9281.0,0.05,9281.0,464.05,8816.95,UPI,0,,,0,,,Delivered,Unknown product_id
+O0059429,C002295,P9999,WH04,West,2026-11-29,2,1099.0,0.0,2198.0,0.0,2198.0,Card,0,,,0,,,Delivered,Unknown product_id
+O0006924,C003259,P9999,WH06,South,2026-01-19,1,6369.0,0.05,6369.0,318.45,6050.55,UPI,0,,,0,,,Delivered,Unknown product_id
+O0006966,C003872,P9999,WH01,North,2026-01-19,1,1264.0,0.15,1264.0,189.6,1074.4,UPI,0,,,1,2026-01-25,Defective or damaged,Returned,Unknown product_id
+O0050708,C003146,P9999,WH05,South,2026-10-20,1,8764.0,0.1,8764.0,876.4,7887.6,Cash on Delivery,0,,,0,,,Delivered,Unknown product_id
+O0029338,C012435,P9999,WH06,South,2026-06-17,1,559.0,0.0,559.0,0.0,559.0,UPI,0,,,0,,,Delivered,Unknown product_id
+O0056130,C010904,P9999,WH04,West,2026-11-09,1,345.0,0.0,345.0,0.0,345.0,Card,0,,,0,,,Delivered,Unknown product_id
+O0000366,C004749,P9999,WH07,East,2025-12-03,2,1331.0,0.05,2662.0,133.1,2528.9,UPI,0,,,0,,,Delivered,Unknown product_id
+O0059785,C013100,P9999,WH04,West,2026-12-02,1,3569.0,0.0,3569.0,0.0,3569.0,UPI,0,,,0,,,Processing,Unknown product_id
+O0046659,C014227,P9999,WH01,North,2026-10-02,1,405.0,0.2,405.0,81.0,324.0,UPI,0,,,0,,,Delivered,Unknown product_id
+O0041575,C012954,P9999,WH06,South,2026-09-01,1,600.0,0.0,600.0,0.0,600.0,Cash on Delivery,0,,,0,,,Delivered,Unknown product_id
+O0009497,C010181,P9999,WH03,East,2026-02-04,2,782.0,0.05,1564.0,78.2,1485.8,UPI,0,,,0,,,Delivered,Unknown product_id
+O0005035,C010355,P9999,WH03,West,2026-01-06,1,9018.0,0.05,9018.0,450.9,8567.1,UPI,0,,,1,2026-01-14,Arrived late,Returned,Unknown product_id
+O0050181,C010457,P9999,WH05,South,2026-10-18,1,9539.0,0.2,9539.0,1907.8,7631.2,Card,0,,,0,,,Delivered,Unknown product_id
+O0018319,C011941,P9999,WH06,South,2026-04-06,1,596.0,0.0,596.0,0.0,596.0,UPI,0,,,0,,,Delivered,Unknown product_id
+O0047596,C012471,P9999,WH06,South,2026-10-07,2,894.0,0.2,1788.0,357.6,1430.4,Cash on Delivery,0,,,0,,,Delivered,Unknown product_id
+O0011019,C012099,P9999,WH07,East,2026-02-15,1,488.0,0.05,488.0,24.4,463.6,Card,0,,,0,,,Delivered,Unknown product_id
+O0054136,C007755,P9999,WH03,West,2026-11-02,2,323.0,0.2,646.0,129.2,516.8,Net Banking,0,,,0,,,Delivered,Unknown product_id
+O0017218,C006094,P9999,WH01,South,2026-03-29,2,851.0,0.05,1702.0,85.1,1616.9,Card,1,2026-03-29,Out of stock,0,,,Cancelled,Unknown product_id
+O0054423,C008512,P9999,WH06,South,2026-11-03,1,430.0,0.15,430.0,64.5,365.5,Cash on Delivery,0,,,0,,,Delivered,Unknown product_id
+O0041778,C004022,P9999,WH02,North,2026-09-02,1,5407.0,0.05,5407.0,270.35,5136.65,Cash on Delivery,0,,,1,2026-09-14,No longer needed,Returned,Unknown product_id
+O0046524,C005084,P9999,WH01,North,2026-10-02,1,1334.0,0.25,1334.0,333.5,1000.5,UPI,0,,,0,,,Delivered,Unknown product_id
+O0030600,C005139,P9999,WH01,North,2026-06-25,3,1286.0,0.05,3858.0,192.9,3665.1,Cash on Delivery,0,,,1,2026-06-30,Not as described,Returned,Unknown product_id
+O0016400,C013914,P9999,WH01,North,2026-03-24,2,2479.0,0.0,4958.0,0.0,4958.0,UPI,0,,,0,,,Delivered,Unknown product_id
+O0018333,C008903,P9999,WH07,East,2026-04-06,2,1115.0,0.15,2230.0,334.5,1895.5,Card,0,,,0,,,Delivered,Unknown product_id
+O0049428,C009569,P9999,WH01,North,2026-10-15,2,972.0,0.2,1944.0,388.8,1555.2,Card,0,,,0,,,Delivered,Unknown product_id
+O0017481,C011991,P9999,WH08,Central,2026-03-31,1,1331.0,0.0,1331.0,0.0,1331.0,UPI,0,,,0,,,Delivered,Unknown product_id
+O0000932,C010462,P9999,WH06,South,2025-12-07,1,477.0,0.05,477.0,23.85,453.15,Cash on Delivery,0,,,0,,,Delivered,Unknown product_id
+O0003133,C004474,P9999,WH01,North,2025-12-23,1,4037.0,0.0,4037.0,0.0,4037.0,UPI,0,,,0,,,Delivered,Unknown product_id
+O0048517,C011625,P9999,WH07,East,2026-10-11,2,790.0,0.2,1580.0,316.0,1264.0,UPI,0,,,0,,,Delivered,Unknown product_id
+O0038862,C002035,P9999,WH01,North,2026-08-14,1,429.0,0.05,429.0,21.45,407.55,UPI,0,,,0,,,Delivered,Unknown product_id
+O0047885,C001098,P9999,WH07,East,2026-10-08,1,224.0,0.25,224.0,56.0,168.0,Card,0,,,0,,,Delivered,Unknown product_id
+O0026664,C014838,P9999,WH03,West,2026-05-30,1,1235.0,0.0,1235.0,0.0,1235.0,Card,0,,,1,2026-06-09,Defective or damaged,Returned,Unknown product_id
+O0018816,C008182,P9999,WH06,South,2026-04-10,1,10823.0,0.0,10823.0,0.0,10823.0,Card,0,,,0,,,Delivered,Unknown product_id
+O0041786,C007068,P9999,WH08,Central,2026-09-02,1,918.0,0.0,918.0,0.0,918.0,Cash on Delivery,0,,,0,,,Delivered,Unknown product_id
+O0015532,C000238,P0399,WH07,East,2026-03-18,1,812.0,0.0,812.0,0.0,812.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0041618,C006034,P0463,WH02,North,2026-09-01,1,5407.0,0.0,5407.0,0.0,5407.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0042562,C006614,P0097,WH01,North,2026-09-08,1,674.0,0.0,674.0,0.0,674.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0009809,C011770,P0317,WH01,North,2026-02-06,1,492.0,0.0,492.0,0.0,492.0,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0004995,C009571,P0233,WH02,North,2026-01-06,2,1421.0,0.1,2842.0,284.2,2557.8,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0056335,C005520,P0352,WH06,South,2026-11-10,1,920.0,0.05,920.0,46.0,874.0,Net Banking,0,,,0,,,Delivered,Its shipment has impossible dates
+O0022084,C009768,P0344,WH05,South,2026-05-02,1,6614.0,0.05,6614.0,330.7,6283.3,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0010731,C011872,P0432,WH01,South,2026-02-13,2,462.0,0.1,924.0,92.4,831.6,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0040631,C005652,P0250,WH03,West,2026-08-25,2,404.0,0.05,808.0,40.4,767.6,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0003431,C000865,P0264,WH02,North,2025-12-25,1,501.0,0.0,501.0,0.0,501.0,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0033139,C013323,P0143,WH07,East,2026-07-12,1,1189.0,0.0,1189.0,0.0,1189.0,Net Banking,0,,,0,,,Delivered,Its shipment has impossible dates
+O0013592,C012031,P0338,WH02,North,2026-03-05,2,1336.0,0.05,2672.0,133.6,2538.4,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0012043,C001098,P0113,WH07,East,2026-02-22,1,6164.0,0.15,6164.0,924.6,5239.4,Net Banking,0,,,0,,,Delivered,Its shipment has impossible dates
+O0042807,C001216,P0170,WH05,South,2026-09-09,1,1242.0,0.05,1242.0,62.1,1179.9,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0049218,C002161,P0061,WH06,West,2026-10-14,1,691.0,0.05,691.0,34.55,656.45,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0007528,C007796,P0461,WH05,South,2026-01-22,1,310.0,0.05,310.0,15.5,294.5,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0025303,C010727,P0338,WH05,South,2026-05-21,1,1336.0,0.0,1336.0,0.0,1336.0,UPI,0,,,1,2026-05-27,Wrong size or fit,Returned,Its shipment has impossible dates
+O0027119,C003881,P0019,WH06,South,2026-06-02,2,813.0,0.1,1626.0,162.6,1463.4,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0021936,C003564,P0109,WH01,North,2026-05-01,1,621.0,0.0,621.0,0.0,621.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0038476,C002871,P0268,WH06,South,2026-08-12,1,672.0,0.15,672.0,100.8,571.2,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0046850,C009719,P0394,WH07,East,2026-10-03,3,991.0,0.05,2973.0,148.65,2824.35,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0050835,C005742,P0037,WH06,South,2026-10-21,1,1336.0,0.15,1336.0,200.4,1135.6,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0035407,C012746,P0379,WH01,North,2026-07-24,1,3351.0,0.1,3351.0,335.1,3015.9,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0027515,C007487,P0392,WH01,North,2026-06-05,2,1149.0,0.15,2298.0,344.7,1953.3,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0014453,C010552,P0275,WH01,North,2026-03-11,1,726.0,0.15,726.0,108.9,617.1,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0051043,C006264,P0450,WH05,South,2026-10-22,1,1205.0,0.1,1205.0,120.5,1084.5,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0025812,C012589,P0345,WH03,West,2026-05-24,1,1151.0,0.0,1151.0,0.0,1151.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0041313,C006568,P0128,WH04,West,2026-08-30,1,1862.0,0.05,1862.0,93.1,1768.9,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0008232,C002404,P0337,WH07,East,2026-01-26,1,6311.0,0.05,6311.0,315.55,5995.45,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0003134,C008939,P0271,WH04,West,2025-12-23,1,592.0,0.0,592.0,0.0,592.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0022869,C001412,P0261,WH08,Central,2026-05-06,1,2063.0,0.05,2063.0,103.15,1959.85,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0052460,C008329,P0144,WH07,East,2026-10-26,1,221.0,0.25,221.0,55.25,165.75,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0052662,C012105,P0117,WH06,South,2026-10-27,1,486.0,0.2,486.0,97.2,388.8,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0045156,C002413,P0427,WH03,West,2026-09-25,1,1214.0,0.0,1214.0,0.0,1214.0,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0037256,C003674,P0114,WH03,West,2026-08-04,1,812.0,0.0,812.0,0.0,812.0,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0012623,C008115,P0093,WH01,North,2026-02-26,1,1235.0,0.0,1235.0,0.0,1235.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0057156,C008109,P0393,WH02,South,2026-11-16,1,6715.0,0.0,6715.0,0.0,6715.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0047923,C010678,P0414,WH05,South,2026-10-08,1,4692.0,0.05,4692.0,234.6,4457.4,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0010479,C009261,P0198,WH08,Central,2026-02-11,1,2292.0,0.0,2292.0,0.0,2292.0,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0002921,C011109,P0044,WH04,West,2025-12-21,1,1182.0,0.0,1182.0,0.0,1182.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0055113,C004558,P0150,WH06,South,2026-11-05,1,2479.0,0.1,2479.0,247.9,2231.1,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0029739,C008384,P0062,WH04,West,2026-06-20,1,257.0,0.0,257.0,0.0,257.0,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0002584,C000791,P0121,WH02,North,2025-12-19,1,929.0,0.15,929.0,139.35,789.65,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0040096,C003304,P0415,WH08,Central,2026-08-22,1,1099.0,0.0,1099.0,0.0,1099.0,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0013844,C005316,P0189,WH03,West,2026-03-07,1,1307.0,0.0,1307.0,0.0,1307.0,Net Banking,0,,,0,,,Delivered,Its shipment has impossible dates
+O0041805,C004937,P0345,WH03,West,2026-09-03,3,1151.0,0.15,3453.0,517.95,2935.05,Cash on Delivery,0,,,1,2026-09-11,Arrived late,Returned,Its shipment has impossible dates
+O0003268,C005218,P0281,WH01,North,2025-12-24,1,7598.0,0.05,7598.0,379.9,7218.1,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0041243,C002854,P0359,WH03,West,2026-08-30,2,1294.0,0.0,2588.0,0.0,2588.0,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0042165,C001943,P0231,WH03,West,2026-09-05,1,762.0,0.0,762.0,0.0,762.0,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0010982,C010020,P0157,WH01,South,2026-02-15,2,1411.0,0.15,2822.0,423.3,2398.7,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0043684,C010066,P0114,WH08,Central,2026-09-15,2,812.0,0.1,1624.0,162.4,1461.6,UPI,0,,,1,2026-09-28,No longer needed,Returned,Its shipment has impossible dates
+O0026151,C012046,P0270,WH07,South,2026-05-27,3,336.0,0.05,1008.0,50.4,957.6,Card,0,,,0,,,Delivered,Its shipment has impossible dates
+O0034866,C011933,P0029,WH02,North,2026-07-22,1,7723.0,0.05,7723.0,386.15,7336.85,UPI,0,,,0,,,Delivered,Its shipment has impossible dates
+O0025042,C012924,P0162,WH01,North,2026-05-19,1,9845.0,0.05,9845.0,492.25,9352.75,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates
+O0041617,C012721,P0183,WH07,West,2026-09-01,1,6777.0,0.1,6777.0,677.7,6099.3,Cash on Delivery,0,,,0,,,Delivered,Its shipment has impossible dates

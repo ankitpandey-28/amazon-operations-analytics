@@ -1,0 +1,9 @@
+warehouse_id,warehouse_name,city,region
+WH01,Delhi NCR FC,Delhi,North
+WH02,Lucknow FC,Lucknow,North
+WH03,Mumbai FC,Mumbai,West
+WH04,Ahmedabad FC,Ahmedabad,West
+WH05,Bengaluru FC,Bengaluru,South
+WH06,Hyderabad FC,Hyderabad,South
+WH07,Kolkata FC,Kolkata,East
+WH08,Nagpur FC,Nagpur,Central
