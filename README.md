@@ -1,4 +1,16 @@
-# E-commerce Operations Analytics & WBR Automation
+<div align="center">
+
+# 📊 E-commerce Operations Analytics & WBR Automation
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-6_dashboards-E97627)
+![Data: simulated](https://img.shields.io/badge/data-simulated-lightgrey)
+
+[What it does](#-what-it-does) · [Findings](#-main-findings-simulated-data) · [Run it](#-run-it) · [Where to look](#-where-to-look) · [Limits](#-known-limits)
+
+</div>
 
 An end-to-end business analyst project. It takes raw order and shipment data, checks its quality, calculates KPIs, writes a weekly business review (WBR) and investigates why KPIs changed.
 
@@ -8,7 +20,7 @@ An end-to-end business analyst project. It takes raw order and shipment data, ch
 
 *Executive dashboard in Tableau Public.*
 
-## What it does
+## ✨ What it does
 
 | Area | Result |
 |---|---|
@@ -22,7 +34,7 @@ An end-to-end business analyst project. It takes raw order and shipment data, ch
 | Reporting | 8-sheet Excel workbook with live formulas, 6 Tableau dashboards, 12 business insights |
 | Tests | 35 automated tests, including SQL and pandas giving the same KPI values |
 
-## Main findings (simulated data)
+## 🔍 Main findings (simulated data)
 
 | Finding | Evidence |
 |---|---|
@@ -33,7 +45,7 @@ An end-to-end business analyst project. It takes raw order and shipment data, ch
 
 These are strong associations, not proven causes. Each investigation lists what is needed to confirm it.
 
-## Run it
+## 🚀 Run it
 
 You need Python and PostgreSQL installed. Built and tested with Python 3.13 and PostgreSQL 18 on Windows 11. The commands are for Windows PowerShell.
 
@@ -58,7 +70,7 @@ The first run creates a private PostgreSQL instance inside the project (`.pgdata
 | `python main.py reports` | Root cause analysis, insights, Excel, Tableau files, documents |
 | `python main.py db-start` / `db-stop` | Start or stop the project database |
 
-## Where to look
+## 📁 Where to look
 
 | File | Content |
 |---|---|
@@ -76,7 +88,7 @@ The first run creates a private PostgreSQL instance inside the project (`.pgdata
 | [docs/business_requirements.md](docs/business_requirements.md) | Users, requirements, limits |
 | [docs/interview_guide.md](docs/interview_guide.md) | Explanation of each module and practice questions |
 
-## Known limits
+## 🚧 Known limits
 
 - One year of data, so no year-on-year comparison.
 - One product line and one shipment for each order.
