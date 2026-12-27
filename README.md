@@ -1,24 +1,75 @@
 <div align="center">
 
-# 📊 E-commerce Operations Analytics & WBR Automation
+# 📊 E-commerce Operations Analytics
+
+<img src="docs/images/banner.jpg" alt="E-commerce Operations Analytics: from raw orders to a weekly business review" width="100%">
+
+**Checks raw order data, calculates the KPIs, writes the weekly business review and finds out why a KPI changed.**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-6_dashboards-E97627)
+![Tests](https://img.shields.io/badge/tests-35_passing-2EA44F)
 ![Data: simulated](https://img.shields.io/badge/data-simulated-lightgrey)
 
-[What it does](#-what-it-does) · [Findings](#-main-findings-simulated-data) · [Run it](#-run-it) · [Where to look](#-where-to-look) · [Limits](#-known-limits)
+[Example](#-one-question-answered) · [Dashboards](#-dashboards) · [What it does](#-what-it-does) · [Findings](#-main-findings-simulated-data) · [Run it](#-run-it) · [Where to look](#-where-to-look) · [Limits](#-known-limits)
 
 </div>
 
-An end-to-end business analyst project. It takes raw order and shipment data, checks its quality, calculates KPIs, writes a weekly business review (WBR) and investigates why KPIs changed.
+> [!NOTE]
+> **The data is simulated.** A Python generator creates it for this portfolio project. It is not Amazon data, and the project
+> is not affiliated with Amazon. Company names in the data are fictional. Targets and unit costs are assumptions.
 
-> **The data is simulated.** A Python generator creates it for this portfolio project. It is not Amazon data, and the project is not affiliated with Amazon. Company names in the data are fictional. Targets and unit costs are assumptions.
+## 🔎 One question, answered
 
-![Executive dashboard in Tableau](docs/images/tableau_executive.png)
+**Why did on-time delivery fall from 94.7% to 87.6% in March?**
 
-*Executive dashboard in Tableau Public.*
+<img src="docs/images/tableau_rca.png" alt="Root cause dashboard: West / SwiftLine Logistics explains 98% of the drop" width="100%">
+
+One carrier in one region, **SwiftLine Logistics in the West**, handled 11% of the volume but accounts for **98% of the drop**.
+Everywhere else stayed level, so changing every carrier would have been the wrong fix.
+
+The generator plants five incidents like this one. The analysis code never reads where they are, and a test checks that it finds
+the right segment for all five.
+
+## 🖥️ Dashboards
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/tableau_executive.png" alt="Executive dashboard with revenue, on-time rate, cancellations and backlog"></td>
+    <td width="50%"><img src="docs/images/tableau_warehouse.png" alt="Warehouse dashboard with late dispatch, on-time rate and backlog"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Executive:</b> the week at a glance</td>
+    <td align="center"><b>Warehouses:</b> who falls behind, and when</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/tableau_partner.png" alt="Delivery partner dashboard with on-time rate by partner and lane"></td>
+    <td width="50%"><img src="docs/images/tableau_wbr.png" alt="Weekly business review with a KPI scorecard"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Delivery partners:</b> the weakest lanes</td>
+    <td align="center"><b>Weekly review:</b> each KPI against its target</td>
+  </tr>
+</table>
+
+Made in Tableau. There is also a [regional dashboard](docs/images/tableau_regional.png).
+
+## ⚙️ How it works
+
+```mermaid
+flowchart LR
+    A[Raw orders and shipments] --> B[38 quality checks]
+    B --> C[Clean data]
+    B --> Q[Quarantine and log]
+    C --> D[(PostgreSQL)] --> E[30 SQL queries]
+    C --> F[13 KPIs]
+    F --> G[Weekly reviews]
+    F --> H[Root cause analysis]
+    F --> I[Excel and Tableau]
+    E <-. tests compare .-> F
+```
 
 ## ✨ What it does
 
@@ -53,7 +104,7 @@ You need Python and PostgreSQL installed. Built and tested with Python 3.13 and 
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-python main.py all        # about 1 minute
+python main.py all        # 1 to 3 minutes
 python -m pytest          # run the tests
 python main.py db-stop    # stop the project database when you are done
 ```
@@ -94,3 +145,12 @@ The first run creates a private PostgreSQL instance inside the project (`.pgdata
 - One product line and one shipment for each order.
 - No data on stock, staffing, web traffic or margin, so some causes stay hypotheses.
 - The Tableau workbook is built but not published online.
+
+## 👤 Author
+
+**Ankit Pandey** · [GitHub](https://github.com/ankitpandey-28) · [LinkedIn](https://www.linkedin.com/in/ankitpandey28/)
+
+<div align="center">
+<br>
+<b>If you find this project useful, consider giving it a ⭐</b>
+</div>
